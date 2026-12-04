@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retry advisor demo</title>
+<style>
+  :root { --bg:#fafafa; --fg:#1b1b1f; --muted:#5b5b66; --card:#fff; --line:#d9d9e0; --accent:#1f5eff; --warn:#7a4b00; --warnbg:#fff4de; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#131316; --fg:#ececf1; --muted:#a0a0ad; --card:#1c1c21; --line:#34343c; --accent:#7aa2ff; --warn:#ffd48a; --warnbg:#3a2d12; }
+  }
+  body { font: 16px/1.5 system-ui, sans-serif; background: var(--bg); color: var(--fg); margin: 0; padding: 16px; }
+  main { max-width: 520px; margin: 0 auto; }
+  .note { background: var(--warnbg); color: var(--warn); padding: 10px 12px; border-radius: 8px; font-size: 14px; }
+  form, #out { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-top: 16px; }
+  label { display: block; font-size: 14px; color: var(--muted); margin-top: 12px; }
+  select, input { width: 100%; box-sizing: border-box; padding: 8px; font-size: 16px; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 6px; }
+  button { margin-top: 16px; padding: 10px 16px; font-size: 16px; background: var(--accent); color: #fff; border: 0; border-radius: 6px; cursor: pointer; }
+  #out { display: none; }
+  .big { font-size: 22px; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Payment retry advisor</h1>
+  <p class="note">Synthetic data only. The recommendations come from a simulator's assumptions, not from real payments.</p>
+  <form id="f">
+    <label for="rail">Rail</label>
+    <select id="rail"><option>card</option><option>upi</option></select>
+    <label for="cls">Failure class</label>
+    <select id="cls">
+      <option>technical</option><option>soft_decline</option><option>insufficient_funds</option>
+      <option>hard_decline</option><option>auth_failed</option><option>pending_timeout</option><option>user_error</option>
+    </select>
+    <label for="amount">Amount (INR)</label>
+    <input id="amount" type="number" min="1" step="any" value="500" required>
+    <label for="hour">Hour of day (0 to 23)</label>
+    <input id="hour" type="number" min="0" max="23" value="12" required>
+    <button type="submit">Get recommendation</button>
+  </form>
+  <section id="out" aria-live="polite">
+    <div class="big" id="action"></div>
+    <p id="detail"></p>
+    <p id="reason"></p>
+  </section>
+</main>
+<script>
+const out = document.getElementById("out");
+const show = (a, d, r) => {
+  document.getElementById("action").textContent = a;
+  document.getElementById("detail").textContent = d;
+  document.getElementById("reason").textContent = r;
+  out.style.display = "block";
+};
+document.getElementById("f").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const body = {
+    rail: rail.value, failure_class: cls.value,
+    amount_inr: Number(amount.value), hour: Number(hour.value),
+  };
+  try {
+    const res = await fetch("/advise", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    const data = await res.json();
+    if (!res.ok) return show("Error", "", typeof data.detail === "string" ? data.detail : "Check the inputs.");
+    const wait = data.delay_min === null ? "No retry" : data.delay_min === 0 ? "Now" : `Wait ${data.delay_min} minutes`;
+    show(data.action.replace("_", " "), `${wait}. Predicted recovery ${(data.p_recovery * 100).toFixed(0)}%.`, data.reason);
+  } catch {
+    show("Error", "", "Could not reach the API. Is uvicorn running?");
+  }
+});
+</script>
+</body>
+</html>
