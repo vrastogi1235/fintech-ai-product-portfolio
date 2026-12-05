@@ -2,23 +2,32 @@
 
 When a payment fails, should you retry it, wait, ask the customer, or stop? This project builds a small advisor for that decision and tests it against a fixed-timing baseline.
 
-This is the first piece: a synthetic dataset. Everything here is invented. The failure mix and the retry odds are assumptions written in `generate.py`, so any result built on this data describes the simulator, not a real payment network.
+Everything here runs on synthetic data. The failure mix and retry odds are assumptions written in `generate.py`, so results describe the simulator, not a real payment network.
 
-## Generate the data
+Read first: the [case study](../../case-studies/payment-retry-advisor.md) and the [PRD](../../product-management/prds/retry-advisor.md).
+
+## Run it
+
+Needs Python 3.12, numpy, scikit-learn, fastapi and uvicorn.
 
 ```
-python generate.py 50000 7      # rows, seed
-python -m unittest -q
+python generate.py 50000 7     # writes transactions.csv (rows, seed)
+python analysis.py             # recovery by failure class and delay
+python backtest.py             # policies vs fixed 60 minutes
+python -m unittest -q          # all tests
+uvicorn api:app                # demo at http://127.0.0.1:8000
 ```
 
-Needs only the Python standard library. The output is `transactions.csv`, which is not committed: the seed makes it reproducible.
+## Files
 
-## What the simulator does
-
-- 50,000 payment attempts over 30 days, split between card and UPI, across eight made-up issuers.
-- A first-attempt failure rate per rail, which rises sharply during issuer outages (three 2-hour outages per issuer).
-- Each failure gets a class, and one logged retry with a randomly assigned delay: 0, 5, 60, 360 or 1,440 minutes. Random assignment mimics a past A/B test, so the data can answer "what would waiting have done".
-- Retry success depends on class and delay, and drops sharply if the issuer is still down at retry time.
+| File | What it does |
+|---|---|
+| `generate.py` | Simulator: attempts, failures, one logged retry per failure |
+| `analysis.py` | Recovery rate by class and delay |
+| `advisor.py` | Rules v0, one rule per failure class |
+| `model.py` | Model v1, scores each delay and decides when to stop |
+| `api.py`, `demo.html` | HTTP API and a small demo page |
+| `backtest.py` | Time-split backtest with intervals |
 
 ## Data dictionary
 
@@ -35,10 +44,11 @@ Needs only the Python standard library. The output is `transactions.csv`, which 
 | `retry_delay_min` | Minutes before the logged retry (failed rows only) |
 | `retry_success` | 1 if the retry succeeded |
 
-How these classes relate to public decline codes is in the [failure taxonomy](../../research/payment-failure-taxonomy.md), once published.
+The data is not committed. The seed makes it reproducible.
 
 ## Limits
 
-- The odds in `RETRY_P` are my assumptions, chosen to be plausible. They are not measured.
-- No customer behaviour beyond the class label, no fees, no pending-payment double-debit modelling.
-- Amounts are in rupees but the simulator carries no currency or country logic.
+- The recovery odds in `RETRY_P` are my assumptions, not measurements.
+- The model learns the simulator, so any gain shows the method works, not that the lift exists in production.
+- No fees, no double-debit modelling for pending payments, no issuer outage detection.
+- The demo page is minimal.
