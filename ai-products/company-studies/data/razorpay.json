@@ -1,0 +1,1339 @@
+{
+ "company": "Razorpay",
+ "collected": "2026-12-05",
+ "method": "28 Reddit search queries via Agent Reach CLI (public-web backend), deduped to 117 unique threads, 82 retained as relevant; pricing, about, terms pages fetched with Obscura; company financial and licence facts via WebSearch result summaries (pages not read). Reddit only; no reading of full threads.",
+ "records": [
+  {
+   "id": "rz001",
+   "source": "reddit",
+   "community": "r/indianstartups",
+   "date": "2026-10-29",
+   "url": "https://www.reddit.com/r/indianstartups/comments/1xifsxl/razorpay_settlements_on_hold_for_25_days_despite/",
+   "themes": [
+    "settlement_hold",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A small D2C seller says settlements were held for about 25 days for a compliance review despite supplying documents and a physical verification visit, and a level-2 grievance escalation was filed.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz002",
+   "source": "reddit",
+   "community": "r/Razorpay_Community",
+   "date": "2026-08-13",
+   "url": "https://www.reddit.com/r/Razorpay_Community/comments/1vndttg/funds_on_hold_compliance/",
+   "themes": [
+    "settlement_hold",
+    "dispute_chargeback"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant says three payments were flagged at partner-bank request and asks whether the process is over after documents and a third-party physical verification.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz003",
+   "source": "reddit",
+   "community": "r/smallbusinessindia",
+   "date": "2025-07-02",
+   "url": "https://www.reddit.com/r/smallbusinessindia/comments/1lpo22w/razorpay_settlement_on_hold_issue/",
+   "themes": [
+    "settlement_hold",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A poster asks whether others see sudden multi-day settlement holds with requests for business model and invoices, and wants a faster-settling gateway.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz004",
+   "source": "reddit",
+   "community": "r/smallbusiness",
+   "date": "2026-09-13",
+   "url": "https://www.reddit.com/r/smallbusiness/comments/1wf7k3a/has_anyone_else_had_their_razorpay_or_stripe/",
+   "themes": [
+    "settlement_hold",
+    "other"
+   ],
+   "user_type": "merchant",
+   "summary": "A poster claims Indian D2C brands are seeing payouts frozen at Razorpay and Stripe amid data-protection-law compliance audits; the claim is unverified speculation.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz005",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2024-08-11",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1epi3hh/how_to_create_detailed_invoice_proof_of_delivery/",
+   "themes": [
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "summary": "A SaaS merchant says settlements were held pending detailed invoices and proof of delivery and asks how to produce them for a software product.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz006",
+   "source": "reddit",
+   "community": "r/UPI",
+   "date": "2026-05-06",
+   "url": "https://www.reddit.com/r/UPI/comments/1t5bvmz/razorpay_upi_refund_is_taking_time/",
+   "themes": [
+    "refund_delay",
+    "payment_failure"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer says a refund confirmed by the gateway with a bank reference has not appeared after two days and the bank cannot trace it.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz007",
+   "source": "reddit",
+   "community": "r/LegalAdviceIndia",
+   "date": "2025-03-05",
+   "url": "https://www.reddit.com/r/LegalAdviceIndia/comments/1j44phr/order_cancelled_no_refund/",
+   "themes": [
+    "refund_delay",
+    "dispute_chargeback"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer paid by debit card for an out-of-stock item, cancelled at the seller request, and says the refund has not been issued; the post is about the seller and gateway together.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz008",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2025-06-16",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1lcv4h2/dispute_raised_on_hdfc_credit_card_for/",
+   "themes": [
+    "dispute_chargeback",
+    "refund_delay"
+   ],
+   "user_type": "payer",
+   "summary": "A cardholder raised a dispute for an undelivered product; the merchant says the gateway refunded it while the issuer shows the merchant supplied delivery evidence, creating confusion.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz009",
+   "source": "reddit",
+   "community": "r/KultCult",
+   "date": "2024-08-31",
+   "url": "https://www.reddit.com/r/KultCult/comments/1f5l5iw/mail_to_them_if_you_havent/",
+   "themes": [
+    "refund_delay",
+    "support_unresponsive"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer says no bank reference number was emailed for a refund and the company only repeated that the refund was initiated and to wait 5-7 days.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz010",
+   "source": "reddit",
+   "community": "r/personalfinanceindia",
+   "date": "2025-03-03",
+   "url": "https://www.reddit.com/r/personalfinanceindia/comments/1j2ljfz/how_to_track_refund_by_rrn_number/",
+   "themes": [
+    "refund_delay"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer with a high-value refund says the merchant side reports it processed with a reference number but the bank shows nothing and bank support is unreachable.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz011",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2026-02-10",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1r0thfi/my_razorpay_account_suspended/",
+   "themes": [
+    "account_suspension",
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant with several months of clean history says the account was suspended despite few disputes among hundreds of transactions.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz012",
+   "source": "reddit",
+   "community": "r/indianstartups",
+   "date": "2026-06-22",
+   "url": "https://www.reddit.com/r/indianstartups/comments/1uccwij/razorpay_account_disabled_no_reason_given/",
+   "themes": [
+    "account_suspension",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant says the account was permanently disabled citing a partner-bank non-compliance reason that phone support could not explain.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz013",
+   "source": "reddit",
+   "community": "r/indianstartups",
+   "date": "2026-07-05",
+   "url": "https://www.reddit.com/r/indianstartups/comments/1unwexx/razorpay_suspended_my_account_but_i_still_got_my/",
+   "themes": [
+    "account_suspension",
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "summary": "A small service business says its account was disabled for customer payments after a large advance payment, with no hold notice, but the settlement still arrived.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz014",
+   "source": "reddit",
+   "community": "r/indianstartups",
+   "date": "2025-05-22",
+   "url": "https://www.reddit.com/r/indianstartups/comments/1ksos69/do_not_use_razorpay_for_your_startup_account/",
+   "themes": [
+    "account_suspension",
+    "integration_api"
+   ],
+   "user_type": "developer",
+   "summary": "A founder says the account was suspended right after about two weeks of integration work and just before marketing began.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz015",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2025-11-05",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1ooq9ah/razorpay_suspended_my_account_and_20000_customer/",
+   "themes": [
+    "account_suspension",
+    "settlement_hold",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A student-run service says an account was suspended for review with about 20,000 rupees of successful payments unsettled and no clear update on tickets.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz016",
+   "source": "reddit",
+   "community": "r/StartUpIndia",
+   "date": "2025-06-23",
+   "url": "https://www.reddit.com/r/StartUpIndia/comments/1li8in9/bad_support_from_razorpay_complete_breakdown_of/",
+   "themes": [
+    "support_unresponsive",
+    "payment_failure"
+   ],
+   "user_type": "merchant",
+   "summary": "A new merchant says the gateway was approved but no transaction works for over three weeks and an open ticket is unresolved.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz017",
+   "source": "reddit",
+   "community": "r/developersIndia",
+   "date": "2025-06-22",
+   "url": "https://www.reddit.com/r/developersIndia/comments/1lhig19/is_there_anyway_to_get_faster_razorpay_customer/",
+   "themes": [
+    "support_unresponsive",
+    "integration_api"
+   ],
+   "user_type": "developer",
+   "summary": "A developer says support is slow and passes queries between teams; a commenter reports escalation to the leadership mailbox produced only a reply that nothing could be done.",
+   "company_reply_visible": "true",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz018",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2024-12-18",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1hgw5ng/support_is_too_slow_in_addressing_the_technical/",
+   "themes": [
+    "payment_failure",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant says over 70 percent of payments fail daily, and multiple tickets go unanswered or are closed without resolution.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz019",
+   "source": "reddit",
+   "community": "r/smallbusinessindia",
+   "date": "2026-02-11",
+   "url": "https://www.reddit.com/r/smallbusinessindia/comments/1r242qv/sharing_my_personal_experience_with_onboarding/",
+   "themes": [
+    "support_unresponsive",
+    "other"
+   ],
+   "user_type": "merchant",
+   "summary": "A small business compares gateway onboarding and reports a pending KYC after about 15 days with no response from customer care.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz020",
+   "source": "reddit",
+   "community": "r/IndiaFinance",
+   "date": "2026-09-25",
+   "url": "https://www.reddit.com/r/IndiaFinance/comments/1wptq4g/ive_used_razorpay_for_years_im_finally_moving_my/",
+   "themes": [
+    "support_unresponsive",
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "A long-time D2C merchant says it is leaving because support bounces issues between agents, and alleges cost-cutting ahead of a listing; the poster cites anecdotes only.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz021",
+   "source": "reddit",
+   "community": "r/StartUpIndia",
+   "date": "2026-09-14",
+   "url": "https://www.reddit.com/r/StartUpIndia/comments/1wg366i/razorpay_hidden_charges_quoted_3_on_international/",
+   "themes": [
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "An exporter says effective cost on international card payments is around 7 percent versus 3 percent quoted, after chargeback guarantee, invoice and tax lines.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz022",
+   "source": "reddit",
+   "community": "r/IndiaBusiness",
+   "date": "2026-08-26",
+   "url": "https://www.reddit.com/r/IndiaBusiness/comments/1vyzf3d/a_warning_about_razorpays_onboarding_trap_and/",
+   "themes": [
+    "fees_pricing",
+    "other"
+   ],
+   "user_type": "merchant",
+   "summary": "A poster says a 200-rupee KYC fee surfaced at the end of onboarding and was not disclosed in the up-front terms.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz023",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2025-04-01",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1jowumx/razorapay_pricing/",
+   "themes": [
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "A prospective merchant asks how pricing works across UPI, cards and other methods.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz024",
+   "source": "reddit",
+   "community": "r/indianstartups",
+   "date": "2026-09-02",
+   "url": "https://www.reddit.com/r/indianstartups/comments/1w4zqol/razorpays_90_days_free_offer_is_bullshit_charged/",
+   "themes": [
+    "fees_pricing",
+    "emi_offer"
+   ],
+   "user_type": "merchant",
+   "summary": "A new merchant says fees were charged on first transactions despite a 90-day free offer, and support said activation date made it ineligible.",
+   "company_reply_visible": "true",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz025",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2026-06-04",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1twtvr6/filing_rbi_ombudsman_complaint_what_compensation/",
+   "themes": [
+    "payment_failure",
+    "refund_delay",
+    "dispute_chargeback"
+   ],
+   "user_type": "payer",
+   "summary": "A payer says a failed-but-debited 2,000-rupee payment remains unresolved after nearly two years, the gateway says it refunded, and the bank disputes it; an ombudsman complaint is planned.",
+   "company_reply_visible": "true",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz026",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2025-06-25",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1lkd9dw/help/",
+   "themes": [
+    "payment_failure",
+    "refund_delay"
+   ],
+   "user_type": "payer",
+   "summary": "A payer asks what to do after a failed payment; commenters suggest keeping proof and waiting for reversal, and one claims holds on merchant money.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz027",
+   "source": "reddit",
+   "community": "r/indianbikes",
+   "date": "2024-08-08",
+   "url": "https://www.reddit.com/r/indianbikes/comments/1en41x9/razorpay_scammed_me/",
+   "themes": [
+    "payment_failure",
+    "refund_delay"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer says money was debited but the gateway shows failure, and neither bank nor merchant helped.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz028",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2026-05-05",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1t4gx9z/payment_deducted_by_razorpay_without_any/",
+   "themes": [
+    "fraud_scam",
+    "payment_failure"
+   ],
+   "user_type": "payer",
+   "summary": "A user claims a payment was deducted without authorisation; only a link and a comment were seen.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz029",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2024-07-18",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1e6h75s/p/",
+   "themes": [
+    "payment_failure",
+    "refund_delay"
+   ],
+   "user_type": "payer",
+   "summary": "A payer says a card deposit payment failed on the merchant side but the amount was deducted.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz030",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2026-04-16",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1smwces/razorpay_pg_video_verification/",
+   "themes": [
+    "other",
+    "integration_api"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant asks if video KYC requiring a physical PAN card is standard after an agent refused a printout.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz031",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2026-01-21",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1qj8og3/was_the_video_kyc_there_for_everyone/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant asks whether video KYC is mandatory for all applicants.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz032",
+   "source": "reddit",
+   "community": "r/StartUpIndia",
+   "date": "2025-10-29",
+   "url": "https://www.reddit.com/r/StartUpIndia/comments/1oj0xy7/stuck_at_razorpay_kyc/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "merchant",
+   "summary": "An unregistered seller is confused about which document to upload at KYC.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz033",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2026-03-17",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1rwbx6r/apparently_nrisocis_arent_supported_unless_they/",
+   "themes": [
+    "other",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A non-resident applicant says documentation and support gave conflicting answers about whether a passport suffices for video KYC.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz034",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2025-08-27",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1n181sq/razor_pay_is_asking_my_website_login_credentials/",
+   "themes": [
+    "fraud_scam",
+    "other"
+   ],
+   "user_type": "merchant",
+   "summary": "A user asks about a request for website login credentials in verification; only an image post with comments was seen.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz035",
+   "source": "reddit",
+   "community": "r/vibecoding",
+   "date": "2026-05-13",
+   "url": "https://www.reddit.com/r/vibecoding/comments/1tc5ngd/alternate_to_razorpay_india_based/",
+   "themes": [
+    "other",
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "A developer says international customers do not trust the gateway and asks for an India-based alternative.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz036",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2025-06-24",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1lje34f/alternative_to_razorpay/",
+   "themes": [
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant calls the company arrogant with poor service and unclear documentation rules for bank detail changes; commenters suggest several alternatives.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz037",
+   "source": "reddit",
+   "community": "r/indianstartups",
+   "date": "2025-05-06",
+   "url": "https://www.reddit.com/r/indianstartups/comments/1kfuzrk/razorpay_or_cashfree_or_easebuzz_which_is_good/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "merchant",
+   "summary": "A poster compares three gateways for subscriptions in India and abroad.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz038",
+   "source": "reddit",
+   "community": "r/indianstartups",
+   "date": "2025-06-13",
+   "url": "https://www.reddit.com/r/indianstartups/comments/1laaky6/looking_for_affordable_or_free_alternatives_of/",
+   "themes": [
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "A founder seeks cheaper or free gateways with international support and cost concerns.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz039",
+   "source": "reddit",
+   "community": "r/indianstartups",
+   "date": "2026-04-29",
+   "url": "https://www.reddit.com/r/indianstartups/comments/1szewzq/razorpay_vs_cashfree_for_selling_digital_stuff_in/",
+   "themes": [
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "A seller of digital goods compares two gateways.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz040",
+   "source": "reddit",
+   "community": "r/StartUpIndia",
+   "date": "2026-07-06",
+   "url": "https://www.reddit.com/r/StartUpIndia/comments/1uoltuv/honest_comparison_razorpay_vs_cashfree_vs_payu/",
+   "themes": [
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "A founder says a 2 percent rate is hurting runway and asks which gateway has better success rates without extra fees.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz041",
+   "source": "reddit",
+   "community": "r/IndianDevelopers",
+   "date": "2026-09-27",
+   "url": "https://www.reddit.com/r/IndianDevelopers/comments/1wrc7up/payment_gateway_charges_comparison_india_2026/",
+   "themes": [
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant reports one gateway charged a flat 2 percent with no other fees while a competitor had separate mandate charges and offer caveats.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz042",
+   "source": "reddit",
+   "community": "r/PaymentProcessing",
+   "date": "2026-10-13",
+   "url": "https://www.reddit.com/r/PaymentProcessing/comments/1x4n0uz/firstever_80000_chargeback_on_razorpay_for_my/",
+   "themes": [
+    "dispute_chargeback"
+   ],
+   "user_type": "merchant",
+   "summary": "A clothing seller describes a first-ever 80,000-rupee international chargeback over alleged sizing mismatch and is under stress about evidence.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz043",
+   "source": "reddit",
+   "community": "r/EcommerceWebsite",
+   "date": "2025-11-04",
+   "url": "https://www.reddit.com/r/EcommerceWebsite/comments/1oo1o2f/international_chargebacks_heres_how_the_actual/",
+   "themes": [
+    "dispute_chargeback",
+    "other"
+   ],
+   "user_type": "merchant",
+   "summary": "A poster outlines how international chargebacks run at the gateway: dashboard notice, evidence upload window of roughly 7-10 days.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz044",
+   "source": "reddit",
+   "community": "r/scamindia",
+   "date": "2026-07-11",
+   "url": "https://www.reddit.com/r/scamindia/comments/1uteq9z/how_i_got_scammed_get_my_999_upi_refund_back/",
+   "themes": [
+    "refund_delay",
+    "other"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer paid via UPI, the seller cancelled and refunded to a store wallet rather than the bank; the complaint is mainly about the seller.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz045",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2025-09-13",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1nfwy2h/razorpay_payment_success_rate_fell_through_a_cliff/",
+   "themes": [
+    "payment_failure"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant says UPI success rate fell from 80 to 53 percent in a week, with expired-request errors on Android webviews.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz046",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2025-11-01",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1oljges/anyone_else_facing_too_many_glitches_with_razorpay/",
+   "themes": [
+    "payment_failure",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant says orders suddenly started failing and support promised resolution in two days.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz047",
+   "source": "reddit",
+   "community": "r/shopify",
+   "date": "2024-12-13",
+   "url": "https://www.reddit.com/r/shopify/comments/1hdfhaa/facing_upi_payment_issues_on_mobile_with_razorpay/",
+   "themes": [
+    "payment_failure",
+    "integration_api"
+   ],
+   "user_type": "merchant",
+   "summary": "A Shopify merchant reports UPI payment problems on mobile.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz048",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2026-04-07",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1serlkm/payment_gateway_error/",
+   "themes": [
+    "payment_failure"
+   ],
+   "user_type": "payer",
+   "summary": "A shopper saw a payment failed error before the QR step on repeated tries.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz049",
+   "source": "reddit",
+   "community": "r/Razorpay_Community",
+   "date": "2026-09-03",
+   "url": "https://www.reddit.com/r/Razorpay_Community/comments/1w5vmv1/autodebit_rejected_by_bank_due_to_gateway_error/",
+   "themes": [
+    "payment_failure",
+    "integration_api"
+   ],
+   "user_type": "merchant",
+   "summary": "A subscription merchant says UPI autopay debits fail with gateway errors and bank rejection messages after successful mandate registration.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz050",
+   "source": "reddit",
+   "community": "r/StartUpIndia",
+   "date": "2025-10-14",
+   "url": "https://www.reddit.com/r/StartUpIndia/comments/1o6c3yp/confused_about_razorpayx_current_account_how_to/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "merchant",
+   "summary": "A founder is confused about how the neo-banking current account works with partner banks.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz051",
+   "source": "reddit",
+   "community": "r/Razorpay_Community",
+   "date": "2026-02-05",
+   "url": "https://www.reddit.com/r/Razorpay_Community/comments/1qwhkwu/about_razorpay_x_charges/",
+   "themes": [
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "A user asks about business banking charges and whether a 10,000-rupee minimum applies.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz052",
+   "source": "reddit",
+   "community": "r/developersIndia",
+   "date": "2024-02-10",
+   "url": "https://www.reddit.com/r/developersIndia/comments/1angeyj/do_not_use_razorpay_its_a_joke/",
+   "themes": [
+    "settlement_hold",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A developer says settlements were blocked while the company demanded confirmation from customers and vendors.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz053",
+   "source": "reddit",
+   "community": "r/IndiaInvestments",
+   "date": "2026-05-14",
+   "url": "https://www.reddit.com/r/IndiaInvestments/comments/1td5d8m/indian_founders_selling_globally_razorpays/",
+   "themes": [
+    "payment_failure",
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "A solo SaaS founder says 60 of 90 recent international card attempts failed at risk checks and customers retried up to 13 times.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz054",
+   "source": "reddit",
+   "community": "r/indian_saas_startups",
+   "date": "2025-11-25",
+   "url": "https://www.reddit.com/r/indian_saas_startups/comments/1p68461/is_contacting_razorpay_support_only_possible/",
+   "themes": [
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant asks whether anything beyond tickets exists for support.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz055",
+   "source": "reddit",
+   "community": "r/StartUpIndia",
+   "date": "2025-05-28",
+   "url": "https://www.reddit.com/r/StartUpIndia/comments/1kxd5w4/razorpay_blocked_my_settlement_of_92k_rs_for_no/",
+   "themes": [
+    "settlement_hold",
+    "account_suspension"
+   ],
+   "user_type": "merchant",
+   "summary": "A seller of study materials says about 92,000 rupees were blocked without a clear reason.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz056",
+   "source": "reddit",
+   "community": "r/SaaS",
+   "date": "2026-10-11",
+   "url": "https://www.reddit.com/r/SaaS/comments/1x36dlr/what_is_the_best_payment_gateway_for_saas_and/",
+   "themes": [
+    "other",
+    "fees_pricing"
+   ],
+   "user_type": "developer",
+   "summary": "A developer reviewing gateways says Razorpay needed PayPal for international payments.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz057",
+   "source": "reddit",
+   "community": "r/StartUpIndia",
+   "date": "2026-09-05",
+   "url": "https://www.reddit.com/r/StartUpIndia/comments/1w7zs2r/is_razorpay_next_unacademy_and_slices_valuation/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "unknown",
+   "summary": "A forum poster speculates secondhand, without evidence, that the company valuation may fall like other startups.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz058",
+   "source": "reddit",
+   "community": "r/EcommerceIndia",
+   "date": "2025-11-14",
+   "url": "https://www.reddit.com/r/EcommerceIndia/comments/1ox3fkl/razorpay_magic_checkout_vs_gokwik_checkout/",
+   "themes": [
+    "integration_api"
+   ],
+   "user_type": "developer",
+   "summary": "A user compares checkout products for speed and support.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz059",
+   "source": "reddit",
+   "community": "r/shopify",
+   "date": "2026-03-02",
+   "url": "https://www.reddit.com/r/shopify/comments/1riizfg/shopify_razorpay_magic_checkout_cod_not_working/",
+   "themes": [
+    "integration_api"
+   ],
+   "user_type": "merchant",
+   "summary": "A Shopify merchant reports cash-on-delivery configuration problems in one-click checkout.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz060",
+   "source": "reddit",
+   "community": "r/indianstartups",
+   "date": "2025-02-21",
+   "url": "https://www.reddit.com/r/indianstartups/comments/1iukxql/issues_with_razorpay_for_recurring_subscriptions/",
+   "themes": [
+    "payment_failure",
+    "integration_api"
+   ],
+   "user_type": "merchant",
+   "summary": "A subscription business says about half of 100 early recurring subscribers churned because auto-debits failed with insufficient funds errors.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz061",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2026-08-07",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1vhzgnz/razorpay_subscriptions_in_test_mode_always_fail/",
+   "themes": [
+    "integration_api"
+   ],
+   "user_type": "developer",
+   "summary": "A developer says test-mode subscriptions always fail with a server error.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz062",
+   "source": "reddit",
+   "community": "r/developersIndia",
+   "date": "2026-02-13",
+   "url": "https://www.reddit.com/r/developersIndia/comments/1r3igrh/fcuk_razor_pay_documentation_can_anyone_help_me/",
+   "themes": [
+    "integration_api",
+    "support_unresponsive"
+   ],
+   "user_type": "developer",
+   "summary": "A developer complains about documentation for card autopay mandates and missing webhook events.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz063",
+   "source": "reddit",
+   "community": "r/indianstartups",
+   "date": "2024-10-21",
+   "url": "https://www.reddit.com/r/indianstartups/comments/1g8yd0r/do_not_use_razorpay_its_scam_and_completely/",
+   "themes": [
+    "other",
+    "fees_pricing",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A founder says a business current account process wasted time, with a branch visit that ended in extra fees.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz064",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2026-05-03",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1t2df8i/razorpayintegration/",
+   "themes": [
+    "integration_api",
+    "support_unresponsive"
+   ],
+   "user_type": "developer",
+   "summary": "A developer says linked-account API calls started failing and support gave no response.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz065",
+   "source": "reddit",
+   "community": "r/developersIndia",
+   "date": "2026-05-29",
+   "url": "https://www.reddit.com/r/developersIndia/comments/1tqt6ev/having_a_tough_time_with_razorpay_integration_for/",
+   "themes": [
+    "integration_api"
+   ],
+   "user_type": "developer",
+   "summary": "A developer says the dashboard lacks testing and webhook data visibility.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz066",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2026-03-10",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1rpsquk/servererror/",
+   "themes": [
+    "integration_api",
+    "support_unresponsive"
+   ],
+   "user_type": "developer",
+   "summary": "A developer reports a server error from the linked account API.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz067",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2025-12-30",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1pzi3ge/getting_a_406_on_creating_orders_need_guide/",
+   "themes": [
+    "integration_api"
+   ],
+   "user_type": "developer",
+   "summary": "A developer reports a 406 error creating orders despite following the docs.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz068",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2025-10-23",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1oei7qe/help_hdfc_had_billed_me_a_full_transaction/",
+   "themes": [
+    "emi_offer",
+    "payment_failure"
+   ],
+   "user_type": "payer",
+   "summary": "A cardholder selected merchant EMI at checkout but the full amount was billed on the next statement.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz069",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2025-07-05",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1lsciw5/card_transaction_not_showing_up_as_emi/",
+   "themes": [
+    "emi_offer"
+   ],
+   "user_type": "payer",
+   "summary": "A cardholder says a 12-month EMI chosen at checkout did not show as EMI in the bank app.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz070",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2025-04-20",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1k3p5lw/emi_didnt_convert_automatically_125_checkout/",
+   "themes": [
+    "emi_offer"
+   ],
+   "user_type": "payer",
+   "summary": "A cardholder selected a 12.5 percent EMI, saw no EMI plan after a week and converted it manually at a higher rate.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz071",
+   "source": "reddit",
+   "community": "r/Bengaluru",
+   "date": "2026-06-25",
+   "url": "https://www.reddit.com/r/Bengaluru/comments/1uf52vi/selected_nocost_emi_got_charged_16_interest/",
+   "themes": [
+    "emi_offer",
+    "dispute_chargeback"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer selected no-cost EMI but was charged 16 percent interest; the merchant says the gateway processed it as standard EMI and denied responsibility.",
+   "company_reply_visible": "true",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz072",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2026-01-21",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1qirry5/conflicting_info_from_razorpay_on_international/",
+   "themes": [
+    "other",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A developer got conflicting calls about whether individuals can enable international payments.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz073",
+   "source": "reddit",
+   "community": "r/EcommerceIndia",
+   "date": "2026-10-24",
+   "url": "https://www.reddit.com/r/EcommerceIndia/comments/1xe4dz0/razorpay_customer_support_how_do_chat_email_and/",
+   "themes": [
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A shopper asks how chat, email and phone support compare and what to ask about escalation.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz074",
+   "source": "reddit",
+   "community": "r/Razorpay",
+   "date": "2025-11-30",
+   "url": "https://www.reddit.com/r/Razorpay/comments/1pak2b9/help/",
+   "themes": [
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A user cannot log in to raise a support ticket.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz075",
+   "source": "reddit",
+   "community": "r/StartUpIndia",
+   "date": "2026-08-14",
+   "url": "https://www.reddit.com/r/StartUpIndia/comments/1vo56am/razorpay_users_how_has_your_support_experience/",
+   "themes": [
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant says support lacks continuity: each contact restarts, tickets lack an owner, and smaller merchants only get general channels.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz076",
+   "source": "reddit",
+   "community": "r/StartUpIndia",
+   "date": "2025-09-24",
+   "url": "https://www.reddit.com/r/StartUpIndia/comments/1npi7xd/best_payment_gateway/",
+   "themes": [
+    "support_unresponsive",
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant lists several gateways tried, saying one had no support, another disabled the account and another charged a surprise annual fee.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz077",
+   "source": "reddit",
+   "community": "r/StartUpIndia",
+   "date": "2024-10-27",
+   "url": "https://www.reddit.com/r/StartUpIndia/comments/1gd2tjr/pay_u_vs_cashfree_vs_phonepe/",
+   "themes": [
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A founder asks for gateway alternatives with better support; a commenter claims an account was stopped after onboarding.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz078",
+   "source": "reddit",
+   "community": "r/indianstartups",
+   "date": "2025-07-23",
+   "url": "https://www.reddit.com/r/indianstartups/comments/1m7751m/so_i_am_struggling_to_get_a_payment_gateway/",
+   "themes": [
+    "account_suspension",
+    "fees_pricing",
+    "support_unresponsive"
+   ],
+   "user_type": "developer",
+   "summary": "A SaaS founder describes slow onboarding and documentation demands from gateways quoting about 2 percent.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz079",
+   "source": "reddit",
+   "community": "r/LegalAdviceIndia",
+   "date": "2025-11-01",
+   "url": "https://www.reddit.com/r/LegalAdviceIndia/comments/1olphd6/upi_payment_via_razorpay_merchant_marked_shipped/",
+   "themes": [
+    "refund_delay",
+    "dispute_chargeback"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer paid a large UPI amount to a seller who marked shipped without tracking and seeks recourse.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz080",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2025-05-06",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1kfzd3z/disputed_transaction/",
+   "themes": [
+    "dispute_chargeback"
+   ],
+   "user_type": "payer",
+   "summary": "A cardholder disputed an extended-warranty purchase and discusses outcomes.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz081",
+   "source": "reddit",
+   "community": "r/frappe_framework",
+   "date": "2025-11-03",
+   "url": "https://www.reddit.com/r/frappe_framework/comments/1on6mwk/is_it_possible_to_integrate_razorpay_payments/",
+   "themes": [
+    "integration_api",
+    "device_hardware"
+   ],
+   "user_type": "developer",
+   "summary": "A developer asks how to connect gateway payments to an ERP point-of-sale module.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rz082",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2025-05-01",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1kci5p4/merchants_which_banks_pos_machine_are_you_using/",
+   "themes": [
+    "device_hardware",
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant asks for lower card machine fees; the gateway is mentioned only in passing.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Standard domestic gateway fee",
+   "value": "2% + GST per successful domestic transaction; RuPay credit card on UPI and some other international/corporate cards 2.15% + GST; zero setup and annual fees",
+   "source_url": "https://razorpay.com/pricing/",
+   "as_of": "2026-12-05",
+   "verified": true
+  },
+  {
+   "claim": "New merchant promo",
+   "value": "Platform fee shown as 0% for first 90 days (was 2%), with an asterisk of conditions",
+   "source_url": "https://razorpay.com/pricing/",
+   "as_of": "2026-12-05",
+   "verified": true
+  },
+  {
+   "claim": "International card pricing",
+   "value": "3% platform fee, +1% optional chargeback protection, plus FX charges; international bank transfers 1%",
+   "source_url": "https://razorpay.com/pricing/",
+   "as_of": "2026-12-05",
+   "verified": true
+  },
+  {
+   "claim": "Settlement options",
+   "value": "Same-day settlement 0.15-0.20%, instant settlement 0.20-0.30%; subject to eligibility",
+   "source_url": "https://razorpay.com/pricing/",
+   "as_of": "2026-12-05",
+   "verified": true
+  },
+  {
+   "claim": "Custom pricing threshold",
+   "value": "Businesses over Rs 5 lakh monthly volume and funded startups steered to custom quotes",
+   "source_url": "https://razorpay.com/pricing/",
+   "as_of": "2026-12-05",
+   "verified": true
+  },
+  {
+   "claim": "Merchant EMI processing and other products priced on page",
+   "value": "Pricing page also lists EMI, POS, business banking and engagement products",
+   "source_url": "https://razorpay.com/pricing/",
+   "as_of": "2026-12-05",
+   "verified": true
+  },
+  {
+   "claim": "Nodal officer and grievance portal exist",
+   "value": "Terms page names a nodal officer email and a grievances portal at razorpay.com/grievances/ (the portal itself was not read)",
+   "source_url": "https://razorpay.com/terms/",
+   "as_of": "2026-12-05",
+   "verified": true
+  },
+  {
+   "claim": "Company description",
+   "value": "Founded by IIT Roorkee alumni; payments, current account and working-capital loans; Bangalore HQ",
+   "source_url": "https://razorpay.com/about/",
+   "as_of": "2026-12-05",
+   "verified": true
+  },
+  {
+   "claim": "FY25 revenue",
+   "value": "About Rs 3,783 crore consolidated, up 65% from Rs 2,296 crore in FY24 (media-reported)",
+   "source_url": "https://inc42.com/buzz/razorpay-slips-into-red-in-fy25-revenue-zooms-65-yoy",
+   "as_of": "FY25 (year to Mar 2025)",
+   "verified": false
+  },
+  {
+   "claim": "FY25 gross profit",
+   "value": "About Rs 1,277 crore, up about 41% (media-reported)",
+   "source_url": "https://entrackr.com/fintrackr/razorpay-revenue-soars-65-in-fy25-gross-profit-crosses-rs-1200-cr-10567344",
+   "as_of": "FY25",
+   "verified": false
+  },
+  {
+   "claim": "FY25 net result",
+   "value": "Net loss about Rs 1,209 crore, attributed mostly to one-time ESOP/redomicile costs; company says profitable excluding them (media-reported; one report said RoC filing pending)",
+   "source_url": "https://yourstory.com/2025/10/razorpay-revenue-jumps-65-in-fy25-loss-widens-on-redomiciling-costs",
+   "as_of": "FY25",
+   "verified": false
+  },
+  {
+   "claim": "FY26 financials",
+   "value": "Not found public as of search; no verified figure",
+   "source_url": "https://www.businesstoday.in/markets/ipo-corner/story/fintech-unicorn-razorpay-files-confidential-drhp-to-launch-its-ipo-check-details-537107-2026-06-16",
+   "as_of": "2026-12",
+   "verified": false
+  },
+  {
+   "claim": "IPO",
+   "value": "Confidential DRHP filed with SEBI around 12 June 2026; fresh issue reported Rs 2,700 crore, other reports Rs 5,000-6,000 crore (conflicting)",
+   "source_url": "https://www.angelone.in/news/ipos/razorpay-takes-first-step-towards-ipo-files-confidential-drhp-with-sebi",
+   "as_of": "2026-06",
+   "verified": false
+  },
+  {
+   "claim": "Payment aggregator licence",
+   "value": "Final RBI online PA authorisation reported Dec 2023",
+   "source_url": "https://entrackr.com/2023/12/razorpay-cashfree-get-final-pa-license-can-onboard-new-merchants",
+   "as_of": "2023-12",
+   "verified": false
+  },
+  {
+   "claim": "Cross-border licence",
+   "value": "RBI PA-CB licence announced 2 Dec 2025",
+   "source_url": "https://razorpay.com/newsroom/razorpay-secures-rbis-cross-border-license-igniting-its-push-to-redefine-global-payments-from-india/",
+   "as_of": "2025-12",
+   "verified": false
+  },
+  {
+   "claim": "Offline/POS licence",
+   "value": "RBI offline payment aggregator (PA-P) approval for Razorpay POS reported",
+   "source_url": "https://razorpay.com/newsroom/razorpay-pos-receives-rbi-approval-for-offline-payment-aggregator-licence/",
+   "as_of": "2026-01",
+   "verified": false
+  },
+  {
+   "claim": "Strategy moves visible",
+   "value": "Cross-border (PA-CB, FlashLinks, MoneySaver export account), POS, RazorpayX business banking, Magic Checkout, subscriptions/UPI AutoPay, merchant EMI/pay later, working-capital lending",
+   "source_url": "https://razorpay.com/pricing/",
+   "as_of": "2026-12-05",
+   "verified": false
+  },
+  {
+   "claim": "Competitors named in community threads",
+   "value": "Cashfree, PayU, PhonePe PG, Stripe, Instamojo, Easebuzz, CCAvenue, Dodo Payments, GoKwik (Juspay and Pine Labs not seen in sample)",
+   "source_url": "https://www.reddit.com/r/StartUpIndia/",
+   "as_of": "2025-2026",
+   "verified": false
+  }
+ ],
+ "limits": "Reddit-only, self-selected and skewed to complainers; small-merchant and developer heavy; summaries based on search-result text (possibly truncated) not full threads; company replies mostly not visible; some threads are about merchants not the gateway, or are neutral questions; claims unverified; no Juspay/Pine Labs/POS device threads; grievance portal page not read; financial facts media-reported, not primary."
+}
