@@ -1,25 +1,26 @@
 # Portfolio status
 
-Last updated: 2026-11-25
+Last updated: 2026-12-06
 
 ## Completed
-- Day 1: repo skeleton, strategy, calendar, skills registry.
+- Week 1: payment retry advisor (synthetic data). See [case study](case-studies/payment-retry-advisor.md).
+- Product teardowns: Stripe Smart Retries, Stripe dispute flow.
+- Research: payment failure taxonomy, failure analysis, dispute lifecycle.
+- PM artifacts: retry advisor PRD, metrics tree, experiment plan.
 
 ## Active
-Day 2 (Nov 26): synthetic payments transaction generator.
+Week 2: dispute evidence copilot (research and teardown done, PRD next).
 
 ## Upcoming
 See CONTENT_CALENDAR.md.
 
 ## Known gaps
-- Ponytail is not installed yet.
-- No Claude API key, so LLM features will have an offline mode.
+- No real data. Everything quantitative comes from a simulator.
+- The demo page is minimal.
+- NPCI figures and card network rules are not yet checked against primary sources.
 
-## Skills to discover
-Python testing, frontend design, data visualisation.
-
-## Publishing history
-None yet.
+## Skills used
+See SKILLS_USED.md.
 
 ## Next action
-Build the transaction generator, with tests, and write its README.
+Draft the dispute evidence copilot PRD.
