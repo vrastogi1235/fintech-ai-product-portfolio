@@ -1,0 +1,25 @@
+{
+  "name": "Razorpay: merchants whose settlements are held or accounts blocked",
+  "unit": "held or blocked merchants",
+  "currency": "Rs",
+  "accounts_per_year": 10000,
+  "monthly_value": 2400,
+  "p_churn": 0.20,
+  "reduction": 0.25,
+  "lifetime_months": 24,
+  "tickets_per_case": 6,
+  "ticket_cost": 150,
+  "ticket_reduction": 0.30,
+  "build_cost": 20000000,
+  "basis": {
+    "accounts_per_year": {"status": "assumed", "note": "A sizing unit. Razorpay knows the real number of holds a year"},
+    "monthly_value": {"status": "assumed", "note": "Rs 2 lakh monthly volume at a 1.2% realised take rate. The headline price is 2% plus GST (read on razorpay.com/pricing), but the realised rate is not public"},
+    "p_churn": {"status": "assumed", "note": "Chance an affected merchant leaves. Posts show merchants asking for a faster-settling gateway, but no rate is public"},
+    "reduction": {"status": "assumed", "note": "Share of that churn a clear status and timeline would prevent"},
+    "lifetime_months": {"status": "assumed", "note": "Months of revenue a retained merchant would still give"},
+    "tickets_per_case": {"status": "assumed", "note": "Support tickets a held case generates. Posts describe repeated tickets and escalations"},
+    "ticket_cost": {"status": "assumed", "note": "Rupees of support cost per ticket"},
+    "ticket_reduction": {"status": "assumed", "note": "Share of those tickets a status page would remove"},
+    "build_cost": {"status": "assumed", "note": "One-off cost of a status layer for held cases"}
+  }
+}
