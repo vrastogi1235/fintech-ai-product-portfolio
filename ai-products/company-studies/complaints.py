@@ -58,13 +58,13 @@ def validate_record(r, allowed_themes):
 
 
 def load_file(path):
-    """Read one research file and tag every record with its company and platform."""
+    """Read one research file and tag every record with its company and platform.\n\n    Company files hold one source each, so the record's own source names the platform.\n    """
     data = json.loads(Path(path).read_text(encoding="utf-8"))
     records = []
     for r in data.get("records", []):
         r = dict(r)
         r.setdefault("company", data.get("company"))
-        r["platform"] = data.get("platform") or data.get("company") or Path(path).stem
+        r["platform"] = data.get("platform") or r.get("source") or data.get("company") or Path(path).stem
         records.append(r)
     return data, records
 
