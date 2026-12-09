@@ -1,0 +1,1845 @@
+{
+ "platform": "app stores",
+ "collected": "2026-12-05",
+ "method": "Apple iTunes Search/Lookup API for app ids, ratings and versions; Apple customer-reviews RSS JSON (mostRecent, pages 1-10) filtered to 1-3 star; reviews paraphrased from title/body snippets. Google Play not attempted (see blocked).",
+ "records": [
+  {
+   "id": "as001",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2022-05-02",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "support_unresponsive",
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says a dealing with the company took days of chasing and felt poorly handled.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as002",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2022-04-05",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says support has not called back for about five days.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as003",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2022-04-04",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "settlement_hold",
+    "login_kyc",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says a payment has been stuck for four days with no call about account activation.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as004",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2022-04-01",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "support_unresponsive",
+    "fees_pricing"
+   ],
+   "user_type": "unknown",
+   "rating": 1,
+   "summary": "Reviewer says there is no customer support and advises against installing.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as005",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2022-03-29",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "settlement_hold",
+    "fraud_scam"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer claims a large settlement has been on hold for years and calls the company fraudulent.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as006",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2022-02-17",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "app_bug_ux"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says the app signs them out after each use, a problem since the start.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as007",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2022-01-22",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "settlement_hold",
+    "dispute_chargeback"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says funds were held without notice while invoices and confirmations were requested.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as008",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2022-01-10",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "other"
+   ],
+   "user_type": "unknown",
+   "rating": 1,
+   "summary": "Reviewer gives a one-line complaint that services are poor.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as009",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2021-12-12",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "fees_pricing",
+    "other"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says promised account credit was removed without notice.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as010",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2021-10-25",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "login_kyc",
+    "account_suspension",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says the account was locked after wrong login attempts and complaints require login.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as011",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2021-09-23",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "settlement_hold",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says funds were held with no confirmation email or communication.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as012",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2021-09-06",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "fraud_scam",
+    "fees_pricing"
+   ],
+   "user_type": "unknown",
+   "rating": 1,
+   "summary": "Reviewer says money was deducted without approval and without them having the app.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as013",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2021-09-05",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "settlement_hold",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says payments have been on hold over a month with no support email or phone found.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as014",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2021-08-17",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "app_bug_ux"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says the app crashes when opening transaction details.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as015",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2021-08-03",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "app_bug_ux"
+   ],
+   "user_type": "merchant",
+   "rating": 2,
+   "summary": "Reviewer asks for a refresh function because new transactions only show after restarting the app.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as016",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2021-07-28",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "app_bug_ux",
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says the app logs out every few hours and lacks a settlement option.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as017",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2021-07-13",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "settlement_hold",
+    "fraud_scam"
+   ],
+   "user_type": "merchant",
+   "rating": 2,
+   "summary": "Reviewer says payments get held suddenly after acceptance over flagged transactions.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as018",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2021-07-05",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says problems stayed unresolved for 12 days and required repeated follow-up.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as019",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2021-06-09",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "login_kyc",
+    "app_bug_ux"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says login fails because OTP verification does not work.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as020",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2021-06-08",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says there is no support phone number and email replies take over a week.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as021",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2021-05-25",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "app_bug_ux",
+    "login_kyc"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says the app requires signing in every time with no stay-logged-in option.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as022",
+   "company": "Razorpay",
+   "source": "apple",
+   "community": "Apple App Store India - Razorpay (id1497250144)",
+   "date": "2021-04-22",
+   "url": "https://apps.apple.com/in/app/id1497250144",
+   "themes": [
+    "app_bug_ux"
+   ],
+   "user_type": "merchant",
+   "rating": 2,
+   "summary": "Reviewer says the app logs them out every couple of hours.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as023",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2026-01-25",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "fees_pricing",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says a brand EMI charge was applied without prior information and support called it policy.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as024",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2026-01-06",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "fees_pricing",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer complains of deductions from UPI payments and poor attitude from local staff.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as025",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-12-19",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "support_unresponsive",
+    "device_hardware"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer reports poor service from untrained executives after buying a product and renting a POS.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as026",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-12-06",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "device_hardware",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says the sound box has not worked for 20 days and the complaint got no response.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as027",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-10-07",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "app_bug_ux"
+   ],
+   "user_type": "merchant",
+   "rating": 3,
+   "summary": "Reviewer says the UPI and stores sections have not opened for two months.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as028",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-10-05",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "fees_pricing",
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says UPI transactions are charged and there is no next-day settlement, with funds held two to three days.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as029",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-10-02",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "device_hardware",
+    "support_unresponsive",
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer lists a faulty swipe machine, poor service and lack of transparency.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as030",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-09-22",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "app_bug_ux",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer, a new customer, reports bugs including the QR section not opening and support glitches.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as031",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-09-22",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "payment_failure",
+    "support_unresponsive",
+    "fraud_scam"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says payments were not received and support did not reply.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as032",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-08-30",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "device_hardware",
+    "payment_failure"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says the payment machine is slow, fails about half of transactions and shows errors despite good internet.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as033",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-08-25",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says extra monthly deductions apply beyond the charges promised at POS setup.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as034",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-08-16",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says calls about real problems get no solution while the team calls to sell insurance.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as035",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-07-27",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "fees_pricing",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says different fees appeared after onboarding and the company is hard to reach.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as036",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-06-29",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "app_bug_ux"
+   ],
+   "user_type": "unknown",
+   "rating": 1,
+   "summary": "Reviewer says the app does not work on iPhone.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as037",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-06-03",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "other"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says the sales team misrepresented the product.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as038",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-05-09",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "payment_failure",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says two calls to customer care did not resolve a missing transaction amount.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as039",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-05-05",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "app_bug_ux",
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer requests transfer notifications and an easier settlement view.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as040",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-04-12",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "app_bug_ux",
+    "payment_failure"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says the app gives no notification on successful UPI payments unlike other apps.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as041",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-04-11",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "device_hardware",
+    "fees_pricing",
+    "app_bug_ux"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer reports frequent machine and app errors and high charges.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as042",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-03-20",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "settlement_hold",
+    "payment_failure"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says a payment of about 80,000 rupees has been pending seven days and not credited.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as043",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-03-19",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "device_hardware",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says the device is not working and customer care is not responding.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as044",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2025-03-11",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "login_kyc",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says a wrong UPI ID persists despite sending documents several times.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as045",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2024-09-29",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "support_unresponsive",
+    "other"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says only sales and collections teams are proactive and service is poor.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as046",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2024-08-19",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "device_hardware",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says a card machine problem has gone unaddressed for three months.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as047",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2024-06-13",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "payment_failure",
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says a customer QR payment of 7,000 rupees was debited but not shown in the app after two days.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as048",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2024-04-29",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "login_kyc",
+    "app_bug_ux"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says the app logs out and login says the mobile number is linked to multiple users.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as049",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2024-04-17",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "settlement_hold",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says payments after swipes are credited only after calling customer care.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as050",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2024-03-21",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "settlement_hold",
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says settlements arrive in small installments with large deductions and weak support.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as051",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2023-12-06",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "other"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer alleges loans were wrongly added to their credit record.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as052",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2023-11-19",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "fees_pricing",
+    "app_bug_ux"
+   ],
+   "user_type": "unknown",
+   "rating": 1,
+   "summary": "Reviewer says the app is not working and unexplained charges were applied.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as053",
+   "company": "Pine Labs",
+   "source": "apple",
+   "community": "Apple App Store India - Pine Labs One (id6444654068)",
+   "date": "2023-10-11",
+   "url": "https://apps.apple.com/in/app/id6444654068",
+   "themes": [
+    "app_bug_ux",
+    "login_kyc"
+   ],
+   "user_type": "unknown",
+   "rating": 1,
+   "summary": "Reviewer says the language selection Continue button is not fully visible so onboarding cannot proceed.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as054",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store India - PayPal (id283646709)",
+   "date": "2022-03-18",
+   "url": "https://apps.apple.com/in/app/id283646709",
+   "themes": [
+    "fees_pricing"
+   ],
+   "user_type": "payer",
+   "rating": 3,
+   "summary": "Reviewer, a user of foreign transactions, lists shortcomings in fees and rates (snippet).",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as055",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store India - PayPal (id283646709)",
+   "date": "2022-03-17",
+   "url": "https://apps.apple.com/in/app/id283646709",
+   "themes": [
+    "fees_pricing",
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says high fees and poor conversion rates, plus salary held over 18 days.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as056",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store India - PayPal (id283646709)",
+   "date": "2022-03-03",
+   "url": "https://apps.apple.com/in/app/id283646709",
+   "themes": [
+    "refund_delay"
+   ],
+   "user_type": "buyer",
+   "rating": 1,
+   "summary": "Reviewer says refunds take long to credit.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as057",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store India - PayPal (id283646709)",
+   "date": "2022-02-01",
+   "url": "https://apps.apple.com/in/app/id283646709",
+   "themes": [
+    "dispute_chargeback"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says PayPal refunded money from their account for services they provided.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as058",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store India - PayPal (id283646709)",
+   "date": "2022-01-26",
+   "url": "https://apps.apple.com/in/app/id283646709",
+   "themes": [
+    "fees_pricing",
+    "account_suspension"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says fees are high and the account can be limited at any time.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as059",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store India - PayPal (id283646709)",
+   "date": "2022-01-19",
+   "url": "https://apps.apple.com/in/app/id283646709",
+   "themes": [
+    "payment_failure",
+    "login_kyc"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Reviewer says the debit card keeps being declined when linking.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as060",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store India - PayPal (id283646709)",
+   "date": "2022-01-09",
+   "url": "https://apps.apple.com/in/app/id283646709",
+   "themes": [
+    "login_kyc"
+   ],
+   "user_type": "unknown",
+   "rating": 1,
+   "summary": "Reviewer says an account cannot be opened without a last name on documents.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as061",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store India - PayPal (id283646709)",
+   "date": "2021-12-21",
+   "url": "https://apps.apple.com/in/app/id283646709",
+   "themes": [
+    "payment_failure",
+    "support_unresponsive"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Reviewer says payments are not sent and support was unhelpful.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as062",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store India - PayPal (id283646709)",
+   "date": "2021-12-08",
+   "url": "https://apps.apple.com/in/app/id283646709",
+   "themes": [
+    "refund_delay"
+   ],
+   "user_type": "buyer",
+   "rating": 1,
+   "summary": "Reviewer says a refund has been outstanding for three months.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as063",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store India - PayPal (id283646709)",
+   "date": "2021-11-30",
+   "url": "https://apps.apple.com/in/app/id283646709",
+   "themes": [
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says money is held for 21 days on small freelance payments.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as064",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store India - PayPal (id283646709)",
+   "date": "2021-11-29",
+   "url": "https://apps.apple.com/in/app/id283646709",
+   "themes": [
+    "fees_pricing"
+   ],
+   "user_type": "payer",
+   "rating": 2,
+   "summary": "Reviewer says international transaction fees and exchange rates are high.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as065",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store India - PayPal (id283646709)",
+   "date": "2021-11-18",
+   "url": "https://apps.apple.com/in/app/id283646709",
+   "themes": [
+    "settlement_hold",
+    "payment_failure"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says a payment shown as transferred never reached their bank account.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as066",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store India - PayPal (id283646709)",
+   "date": "2021-11-17",
+   "url": "https://apps.apple.com/in/app/id283646709",
+   "themes": [
+    "account_suspension"
+   ],
+   "user_type": "unknown",
+   "rating": 1,
+   "summary": "Reviewer says their account was permanently limited without a reason and help was not given.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as067",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store India - PayPal (id283646709)",
+   "date": "2021-11-07",
+   "url": "https://apps.apple.com/in/app/id283646709",
+   "themes": [
+    "account_suspension",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says account limitation affects sellers with no proper support to resolve it.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as068",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store India - PayPal (id283646709)",
+   "date": "2021-10-07",
+   "url": "https://apps.apple.com/in/app/id283646709",
+   "themes": [
+    "settlement_hold"
+   ],
+   "user_type": "unknown",
+   "rating": 2,
+   "summary": "Reviewer says 800 USD got stuck and was not received.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as069",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store India - PayPal (id283646709)",
+   "date": "2021-09-07",
+   "url": "https://apps.apple.com/in/app/id283646709",
+   "themes": [
+    "support_unresponsive"
+   ],
+   "user_type": "unknown",
+   "rating": 1,
+   "summary": "Reviewer says no live agent or phone is available, only a chatbot.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as070",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store India - PayPal (id283646709)",
+   "date": "2021-09-06",
+   "url": "https://apps.apple.com/in/app/id283646709",
+   "themes": [
+    "settlement_hold",
+    "account_suspension",
+    "fraud_scam"
+   ],
+   "user_type": "unknown",
+   "rating": 1,
+   "summary": "Reviewer alleges funds are frozen with no reason given.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as071",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2026-09-08",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "app_bug_ux",
+    "dispute_chargeback"
+   ],
+   "user_type": "buyer",
+   "rating": 1,
+   "summary": "Reviewer says the payment edit feature rejects a P.O. box billing address and feels seller-oriented.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as072",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2026-08-26",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "fraud_scam",
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer alleges the company withholds funds and requests more information.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as073",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2026-07-09",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "login_kyc",
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer reports constant login problems and a 21-day hold on every transaction.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as074",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2026-06-19",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "app_bug_ux"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer dislikes a daily summary notification that is hard to turn off.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as075",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2026-06-18",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "account_suspension",
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says the account was deactivated after one day and 2,000 dollars cannot be withdrawn for 180 days.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as076",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2026-04-29",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "account_suspension",
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says the product is not designed for sole proprietors.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as077",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2026-04-14",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer criticizes the terms of an offered working capital loan.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as078",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2026-04-05",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "device_hardware",
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "rating": 3,
+   "summary": "Reviewer says the scanner is unreliable and transfers to the bank are limited.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as079",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2026-04-01",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "login_kyc",
+    "app_bug_ux"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says login freezes after entering credentials.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as080",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2026-03-23",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "account_suspension",
+    "login_kyc"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says payments over 2,000 dollars repeatedly led to restriction and repeat document requests.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as081",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2026-02-20",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "login_kyc",
+    "app_bug_ux"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says Face ID and code login loops repeatedly.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as082",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2026-01-26",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "account_suspension",
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says the account was deactivated and funds held without reason.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as083",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2026-01-24",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "app_bug_ux"
+   ],
+   "user_type": "merchant",
+   "rating": 3,
+   "summary": "Reviewer says linking a bank account gets stuck.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as084",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2026-01-06",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "account_suspension",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says customer service is poor and closing the account is difficult.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as085",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2025-12-26",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "app_bug_ux"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says the mobile app has not opened for a month.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as086",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2025-12-20",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "app_bug_ux"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says sales insights no longer load.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as087",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2025-11-12",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "account_suspension"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says the account was blocked without explanation.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as088",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal Business (id1053148887)",
+   "date": "2025-10-07",
+   "url": "https://apps.apple.com/us/app/id1053148887",
+   "themes": [
+    "app_bug_ux"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says invoicing errors prevent creating, sending or saving invoices.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as089",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal (id283646709)",
+   "date": "2026-12-03",
+   "url": "https://apps.apple.com/us/app/id283646709",
+   "themes": [
+    "account_suspension",
+    "support_unresponsive"
+   ],
+   "user_type": "unknown",
+   "rating": 1,
+   "summary": "Reviewer says they were banned without an explanation.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as090",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal (id283646709)",
+   "date": "2026-12-02",
+   "url": "https://apps.apple.com/us/app/id283646709",
+   "themes": [
+    "app_bug_ux"
+   ],
+   "user_type": "payer",
+   "rating": 2,
+   "summary": "Reviewer dislikes the latest update to the home page layout.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as091",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal (id283646709)",
+   "date": "2026-12-02",
+   "url": "https://apps.apple.com/us/app/id283646709",
+   "themes": [
+    "fees_pricing",
+    "dispute_chargeback"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Reviewer says they were charged twice for months.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as092",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal (id283646709)",
+   "date": "2026-12-01",
+   "url": "https://apps.apple.com/us/app/id283646709",
+   "themes": [
+    "app_bug_ux"
+   ],
+   "user_type": "payer",
+   "rating": 2,
+   "summary": "Reviewer says the home screen is crowded with ads and shopping promotions.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as093",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal (id283646709)",
+   "date": "2026-11-30",
+   "url": "https://apps.apple.com/us/app/id283646709",
+   "themes": [
+    "refund_delay",
+    "dispute_chargeback"
+   ],
+   "user_type": "buyer",
+   "rating": 1,
+   "summary": "Reviewer says a returned unopened package led to refund trouble.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as094",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal (id283646709)",
+   "date": "2026-11-29",
+   "url": "https://apps.apple.com/us/app/id283646709",
+   "themes": [
+    "app_bug_ux",
+    "support_unresponsive"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Reviewer says too many ads, undeletable notifications, and three calls about it.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as095",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal (id283646709)",
+   "date": "2026-11-29",
+   "url": "https://apps.apple.com/us/app/id283646709",
+   "themes": [
+    "account_suspension"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Reviewer says limits are placed on their account when customers pay deposits.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as096",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal (id283646709)",
+   "date": "2026-11-28",
+   "url": "https://apps.apple.com/us/app/id283646709",
+   "themes": [
+    "fraud_scam",
+    "fees_pricing"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Reviewer says over 600 dollars was taken over a year and support denied it.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as097",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal (id283646709)",
+   "date": "2026-11-24",
+   "url": "https://apps.apple.com/us/app/id283646709",
+   "themes": [
+    "fraud_scam",
+    "settlement_hold"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Reviewer says after a hack and refund it is now impossible to withdraw.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as098",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal (id283646709)",
+   "date": "2026-11-21",
+   "url": "https://apps.apple.com/us/app/id283646709",
+   "themes": [
+    "login_kyc"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Reviewer says their ID was not accepted for debit card access to funds.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "as099",
+   "company": "PayPal",
+   "source": "apple",
+   "community": "Apple App Store US - PayPal (id283646709)",
+   "date": "2026-11-19",
+   "url": "https://apps.apple.com/us/app/id283646709",
+   "themes": [
+    "fraud_scam",
+    "dispute_chargeback"
+   ],
+   "user_type": "buyer",
+   "rating": 1,
+   "summary": "Reviewer says a seller on a marketplace did not deliver and the dispute was unresolved.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  }
+ ],
+ "aggregates": [
+  {
+   "company": "Razorpay",
+   "app": "Razorpay - Accept Payments Now (merchant app) v3.0.12, updated 2026-11-17",
+   "store": "Apple App Store",
+   "country": "India",
+   "rating": 4.55,
+   "rating_count": 3086,
+   "as_of": "2026-12-05",
+   "url": "https://apps.apple.com/in/app/id1497250144"
+  },
+  {
+   "company": "Razorpay",
+   "app": "Razorpay - Accept Payments Now v3.0.12",
+   "store": "Apple App Store",
+   "country": "US",
+   "rating": 4.13,
+   "rating_count": 23,
+   "as_of": "2026-12-05",
+   "url": "https://apps.apple.com/us/app/id1497250144"
+  },
+  {
+   "company": "Razorpay",
+   "app": "RazorpayX v2.6.8, updated 2024-09-19",
+   "store": "Apple App Store",
+   "country": "India",
+   "rating": 4.33,
+   "rating_count": 285,
+   "as_of": "2026-12-05",
+   "url": "https://apps.apple.com/in/app/id1542911810"
+  },
+  {
+   "company": "Razorpay",
+   "app": "RazorpayX v2.6.8",
+   "store": "Apple App Store",
+   "country": "US",
+   "rating": 3.67,
+   "rating_count": 3,
+   "as_of": "2026-12-05",
+   "url": "https://apps.apple.com/us/app/id1542911810"
+  },
+  {
+   "company": "Razorpay",
+   "app": "Razorpay DigiPOS v19.0, updated 2026-11-27",
+   "store": "Apple App Store",
+   "country": "India",
+   "rating": 4.15,
+   "rating_count": 13,
+   "as_of": "2026-12-05",
+   "url": "https://apps.apple.com/in/app/id6520383285"
+  },
+  {
+   "company": "Pine Labs",
+   "app": "Pine Labs One v4.9.0, updated 2026-10-01",
+   "store": "Apple App Store",
+   "country": "India",
+   "rating": 3.21,
+   "rating_count": 466,
+   "as_of": "2026-12-05",
+   "url": "https://apps.apple.com/in/app/id6444654068"
+  },
+  {
+   "company": "Pine Labs",
+   "app": "PinePerks (consumer) v6.3.1, updated 2026-12-02",
+   "store": "Apple App Store",
+   "country": "India",
+   "rating": 3.94,
+   "rating_count": 289,
+   "as_of": "2026-12-05",
+   "url": "https://apps.apple.com/in/app/id908644471"
+  },
+  {
+   "company": "Pine Labs",
+   "app": "EMI World by Pine Labs v260323, updated 2026-03-31",
+   "store": "Apple App Store",
+   "country": "India",
+   "rating": 4.18,
+   "rating_count": 44,
+   "as_of": "2026-12-05",
+   "url": "https://apps.apple.com/in/app/id6450504047"
+  },
+  {
+   "company": "Pine Labs",
+   "app": "Bharat Yatra v1.8.1, updated 2026-07-13",
+   "store": "Apple App Store",
+   "country": "India",
+   "rating": 4.11,
+   "rating_count": 293,
+   "as_of": "2026-12-05",
+   "url": "https://apps.apple.com/in/app/id6744370570"
+  },
+  {
+   "company": "PayPal",
+   "app": "PayPal - Send, Manage, Pay v10.11.2, updated 2026-12-01",
+   "store": "Apple App Store",
+   "country": "India",
+   "rating": 4.41,
+   "rating_count": 16436,
+   "as_of": "2026-12-05",
+   "url": "https://apps.apple.com/in/app/id283646709"
+  },
+  {
+   "company": "PayPal",
+   "app": "PayPal - Pay, Send, Save v10.11.2",
+   "store": "Apple App Store",
+   "country": "US",
+   "rating": 4.78,
+   "rating_count": 6299283,
+   "as_of": "2026-12-05",
+   "url": "https://apps.apple.com/us/app/id283646709"
+  },
+  {
+   "company": "PayPal",
+   "app": "PayPal Business v2025.04.24, updated 2025-04-24",
+   "store": "Apple App Store",
+   "country": "India",
+   "rating": 4.13,
+   "rating_count": 668,
+   "as_of": "2026-12-05",
+   "url": "https://apps.apple.com/in/app/id1053148887"
+  },
+  {
+   "company": "PayPal",
+   "app": "PayPal Business v2025.04.24",
+   "store": "Apple App Store",
+   "country": "US",
+   "rating": 4.19,
+   "rating_count": 29359,
+   "as_of": "2026-12-05",
+   "url": "https://apps.apple.com/us/app/id1053148887"
+  },
+  {
+   "company": "PayPal",
+   "app": "PayPal POS (ex Zettle) v8.34.2, updated 2026-11-03",
+   "store": "Apple App Store",
+   "country": "US",
+   "rating": 3.16,
+   "rating_count": 1176,
+   "as_of": "2026-12-05",
+   "url": "https://apps.apple.com/us/app/id711923939"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Apple RSS returned reviews only for: Razorpay India (50 reviews, all dated 2021-2022), Pine Labs One India (50), PayPal India (50, dated 2021-2022), PayPal Business US (200), PayPal US (250).",
+   "value": "",
+   "source_url": "",
+   "as_of": "",
+   "verified": false
+  },
+  {
+   "claim": "Razorpay merchant app has 3086 India ratings at 4.55 average, yet the retrievable low-rated reviews are mostly 1 star and older than 2025.",
+   "value": "",
+   "source_url": "",
+   "as_of": "",
+   "verified": false
+  },
+  {
+   "claim": "Pine Labs One India has a 3.21 average over 466 ratings, the lowest of the main merchant apps found.",
+   "value": "",
+   "source_url": "",
+   "as_of": "",
+   "verified": false
+  },
+  {
+   "claim": "Records for PayPal Business US and PayPal US are in the 2025-2026 range; reviews skew to account limits, holds, login failures and app redesign complaints.",
+   "value": "",
+   "source_url": "",
+   "as_of": "",
+   "verified": false
+  },
+  {
+   "claim": "Reviewer-reported claims are unverified allegations; company responses are not in the feed.",
+   "value": "",
+   "source_url": "",
+   "as_of": "",
+   "verified": false
+  }
+ ],
+ "blocked": [
+  "Google Play pages not fetched for any company (not attempted; Play review text is JS-rendered, so Google-sourced records are absent).",
+  "Apple RSS returned zero review entries for RazorpayX (IN/US), Razorpay US, Razorpay DigiPOS, PinePerks, EMI World and PayPal Business India."
+ ],
+ "limits": "Snippet-only, Apple RSS caps at 500 recent reviews and appears to return partial sets; Razorpay and PayPal India reviews are old (2021-2022). Aggregate URLs point to the iTunes lookup pattern, not exact. No names or quotes recorded. Not a representative sample."
+}

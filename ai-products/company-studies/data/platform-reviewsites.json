@@ -1,0 +1,1221 @@
+{
+ "platform": "review sites",
+ "collected": "2026-12-05",
+ "method": "Obscura fetch --dump text on public pages; paraphrased one sentence per record, no identifiers",
+ "records": [
+  {
+   "id": "rv001",
+   "company": "Razorpay",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-12-05",
+   "url": "https://razorpay.pissedconsumer.com/review.html",
+   "themes": [
+    "fraud_scam",
+    "dispute_chargeback"
+   ],
+   "user_type": "payer",
+   "rating": null,
+   "summary": "Reports an unrecognised debit of about 2,100 rupees and asks for transaction details and a refund.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv002",
+   "company": "Razorpay",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-12-05",
+   "url": "https://razorpay.pissedconsumer.com/review.html",
+   "themes": [
+    "dispute_chargeback",
+    "fraud_scam"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Reports repeated small bank deductions attributed to the company after loans were cleared, with no explanation received.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv003",
+   "company": "Razorpay",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-12-04",
+   "url": "https://razorpay.pissedconsumer.com/review.html",
+   "themes": [
+    "settlement_hold",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "Merchant asks for release of a pending settlement and says the contact number given by the company was wrong.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv004",
+   "company": "Razorpay",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-12-03",
+   "url": "https://razorpay.pissedconsumer.com/review.html",
+   "themes": [
+    "dispute_chargeback",
+    "refund_delay"
+   ],
+   "user_type": "payer",
+   "rating": null,
+   "summary": "Reports automatic debits of the same amount three times after a loan was repaid and requests a refund.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv005",
+   "company": "Razorpay",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-12-03",
+   "url": "https://razorpay.pissedconsumer.com/review.html",
+   "themes": [
+    "refund_delay",
+    "payment_failure",
+    "support_unresponsive"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Refund requested several days earlier still shows as processing, payments failed many times and calls went unanswered.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv006",
+   "company": "Razorpay",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-12-03",
+   "url": "https://razorpay.pissedconsumer.com/review.html",
+   "themes": [
+    "refund_delay",
+    "support_unresponsive"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Refund keeps failing while a payout link nears expiry, and the customer says no support line is reachable.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv007",
+   "company": "Razorpay",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-12-02",
+   "url": "https://razorpay.pissedconsumer.com/review.html",
+   "themes": [
+    "emi_offer",
+    "support_unresponsive"
+   ],
+   "user_type": "payer",
+   "rating": null,
+   "summary": "EMI plan for a dental treatment was finished but a new payment notice arrived, and the support call could not be connected.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv008",
+   "company": "Razorpay",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-12-01",
+   "url": "https://razorpay.pissedconsumer.com/review.html",
+   "themes": [
+    "fraud_scam",
+    "dispute_chargeback"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Reports a monthly auto-debit mandate the person says they never authorised and asks for cancellation, merchant identification and refund.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv009",
+   "company": "Razorpay",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2026-12-03",
+   "url": "https://www.consumercomplaints.in/search/razorpay",
+   "themes": [
+    "refund_delay",
+    "payment_failure"
+   ],
+   "user_type": "buyer",
+   "rating": null,
+   "summary": "Online order was cancelled twice but the payment amount was still debited from the buyer's account.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv010",
+   "company": "Razorpay",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2026-09-09",
+   "url": "https://www.consumercomplaints.in/search/razorpay",
+   "themes": [
+    "payment_failure",
+    "refund_delay"
+   ],
+   "user_type": "payer",
+   "rating": null,
+   "summary": "Seat acceptance fee for a college admission was debited but the payment was recorded as failed.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv011",
+   "company": "Razorpay",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2026-04-04",
+   "url": "https://www.consumercomplaints.in/search/razorpay",
+   "themes": [
+    "payment_failure"
+   ],
+   "user_type": "payer",
+   "rating": null,
+   "summary": "Pension account contribution was debited from the bank but not credited and no receipt generated after a gateway error.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv012",
+   "company": "Razorpay",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2026-04-02",
+   "url": "https://www.consumercomplaints.in/search/razorpay",
+   "themes": [
+    "refund_delay"
+   ],
+   "user_type": "buyer",
+   "rating": null,
+   "summary": "Refund for a train ticket booking has not reached the account.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv013",
+   "company": "Razorpay",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2026-03-15",
+   "url": "https://www.consumercomplaints.in/search/razorpay",
+   "themes": [
+    "fraud_scam",
+    "dispute_chargeback"
+   ],
+   "user_type": "payer",
+   "rating": null,
+   "summary": "Asks under whose authority two ACH debits were taken from the bank account.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv014",
+   "company": "Razorpay",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2025-09-09",
+   "url": "https://www.consumercomplaints.in/search/razorpay",
+   "themes": [
+    "dispute_chargeback"
+   ],
+   "user_type": "payer",
+   "rating": null,
+   "summary": "Reports a small deduction made without permission.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv015",
+   "company": "Razorpay",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2025-08-01",
+   "url": "https://www.consumercomplaints.in/search/razorpay",
+   "themes": [
+    "refund_delay",
+    "support_unresponsive"
+   ],
+   "user_type": "payer",
+   "rating": null,
+   "summary": "Refund promised by a service provider for a cancelled company registration remains unpaid after months of follow up.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv016",
+   "company": "Razorpay",
+   "source": "sitejabber",
+   "community": "sitejabber",
+   "date": "2023-01-12",
+   "url": "https://www.sitejabber.com/reviews/razorpay.com",
+   "themes": [
+    "account_suspension",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Software merchant says the account was blocked without reason and the business model was declared unsupported (older 2023 review).",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv017",
+   "company": "Razorpay",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-12-01",
+   "url": "https://razorpay.pissedconsumer.com/review.html",
+   "themes": [
+    "other"
+   ],
+   "user_type": "unknown",
+   "rating": 5,
+   "summary": "Short positive review giving ten out of ten with no detail.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv018",
+   "company": "Pine Labs",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-11-24",
+   "url": "https://pine-labs.pissedconsumer.com/review.html",
+   "themes": [
+    "fees_pricing",
+    "device_hardware",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Merchant says card machine deinstallation request was ignored, no engineer came and mandate debits continued for over a year.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv019",
+   "company": "Pine Labs",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-11-06",
+   "url": "https://pine-labs.pissedconsumer.com/review.html",
+   "themes": [
+    "device_hardware",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "Terminal shows a licence-inactive message at login and asks the user to contact support.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv020",
+   "company": "Pine Labs",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-09-11",
+   "url": "https://pine-labs.pissedconsumer.com/review.html",
+   "themes": [
+    "fees_pricing",
+    "device_hardware"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Says invoices and deductions continued after disconnection was confirmed.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv021",
+   "company": "Pine Labs",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-08-25",
+   "url": "https://pine-labs.pissedconsumer.com/review.html",
+   "themes": [
+    "refund_delay",
+    "payment_failure"
+   ],
+   "user_type": "buyer",
+   "rating": null,
+   "summary": "Rail ticket was not booked and the refund reportedly went to a merchant account instead of the buyer.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv022",
+   "company": "Pine Labs",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2025-03-20",
+   "url": "https://pine-labs.pissedconsumer.com/review.html",
+   "themes": [
+    "fees_pricing",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "Wants to stop using the machines and says charges continue while an executive could not be reached.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv023",
+   "company": "Pine Labs",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2025-02-09",
+   "url": "https://pine-labs.pissedconsumer.com/review.html",
+   "themes": [
+    "device_hardware"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "Swipe machine will not restart after being switched off and only beeps periodically.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv024",
+   "company": "Pine Labs",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2024-08-26",
+   "url": "https://pine-labs.pissedconsumer.com/review.html",
+   "themes": [
+    "device_hardware",
+    "fees_pricing",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "Annual plan fee was debited but the swipe machine had not been delivered and the executive gave no status updates (2024).",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv025",
+   "company": "Pine Labs",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2024-08-10",
+   "url": "https://pine-labs.pissedconsumer.com/review.html",
+   "themes": [
+    "account_suspension",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Deactivation requested years earlier, yet services reportedly continue under a closed dealership (2024).",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv026",
+   "company": "Pine Labs",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2024-07-10",
+   "url": "https://pine-labs.pissedconsumer.com/review.html",
+   "themes": [
+    "integration_api",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Could not get help activating an international terminal identifier (2024).",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv027",
+   "company": "Pine Labs",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2026-10-02",
+   "url": "https://www.consumercomplaints.in/search/pine-labs",
+   "themes": [
+    "payment_failure",
+    "other"
+   ],
+   "user_type": "buyer",
+   "rating": null,
+   "summary": "Gift code order on the company's voucher site was paid but codes were not received by email.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv028",
+   "company": "Pine Labs",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2025-11-27",
+   "url": "https://www.consumercomplaints.in/search/pine-labs",
+   "themes": [
+    "dispute_chargeback",
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "Says two small unexplained debits hit a current account though no terminal has been held for years.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv029",
+   "company": "Pine Labs",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2025-03-03",
+   "url": "https://www.consumercomplaints.in/search/pine-labs",
+   "themes": [
+    "other"
+   ],
+   "user_type": "unknown",
+   "rating": null,
+   "summary": "Field worker says salary was withheld after resignation from a sales role.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv030",
+   "company": "Pine Labs",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2023-01-01",
+   "url": "https://www.consumercomplaints.in/search/pine-labs",
+   "themes": [
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "Merchant says card swipe payment settlement from an installer partner has not arrived (older complaint).",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv031",
+   "company": "Pine Labs",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2022-06-01",
+   "url": "https://www.consumercomplaints.in/search/pine-labs",
+   "themes": [
+    "fees_pricing",
+    "device_hardware"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "Says promised machine price and free rent period differed from the charges later billed.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv032",
+   "company": "Pine Labs",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2022-06-01",
+   "url": "https://www.consumercomplaints.in/search/pine-labs",
+   "themes": [
+    "device_hardware",
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "Says request to uninstall a POS machine was not processed and a charge is being auto-deducted.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv033",
+   "company": "Pine Labs",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2022-05-14",
+   "url": "https://www.consumercomplaints.in/search/pine-labs",
+   "themes": [
+    "settlement_hold",
+    "fraud_scam"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "Merchant alleges settlement of a large card payment never arrived after a machine deposit was paid to a partner.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv034",
+   "company": "Pine Labs",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2022-06-01",
+   "url": "https://www.consumercomplaints.in/search/pine-labs",
+   "themes": [
+    "fees_pricing",
+    "dispute_chargeback"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "Alleges money was taken from the bank account through an ECS mandate without valid basis.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv035",
+   "company": "Pine Labs",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2022-06-01",
+   "url": "https://www.consumercomplaints.in/search/pine-labs",
+   "themes": [
+    "emi_offer",
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "Shop owner disputes EMI service debits and advance payments taken for a countertop device.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv036",
+   "company": "Pine Labs",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2022-06-01",
+   "url": "https://www.consumercomplaints.in/search/pine-labs",
+   "themes": [
+    "fees_pricing",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "Service cancelled in 2020 but monthly bills and collection calls continue.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv037",
+   "company": "Pine Labs",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2022-06-01",
+   "url": "https://www.consumercomplaints.in/search/pine-labs",
+   "themes": [
+    "settlement_hold",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "UPI payments of a few thousand rupees were not settled and escalation gave no firm commitment.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv038",
+   "company": "Pine Labs",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2022-06-01",
+   "url": "https://www.consumercomplaints.in/search/pine-labs",
+   "themes": [
+    "device_hardware",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "Terminal identifier error unresolved for over six weeks.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv039",
+   "company": "Pine Labs",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2022-06-01",
+   "url": "https://www.consumercomplaints.in/search/pine-labs",
+   "themes": [
+    "device_hardware",
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "Says the sales agent misdescribed bank coverage and the delivered machine lacked selected banks.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv040",
+   "company": "PayPal",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-12-04",
+   "url": "https://paypal.pissedconsumer.com/review.html",
+   "themes": [
+    "account_suspension"
+   ],
+   "user_type": "unknown",
+   "rating": null,
+   "summary": "Account permanently limited by an automated decision and the user wants it restored.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv041",
+   "company": "PayPal",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-11-08",
+   "url": "https://paypal.pissedconsumer.com/review.html",
+   "themes": [
+    "settlement_hold",
+    "account_suspension"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Funds said to be held for 180 days without clear reason, causing hardship; a later update notes only an acknowledgement of the complaint.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv042",
+   "company": "PayPal",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-11-07",
+   "url": "https://paypal.pissedconsumer.com/review.html",
+   "themes": [
+    "refund_delay",
+    "payment_failure"
+   ],
+   "user_type": "payer",
+   "rating": null,
+   "summary": "Pending payment stuck over 30 days and cannot be cancelled or refunded.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv043",
+   "company": "PayPal",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-10-26",
+   "url": "https://paypal.pissedconsumer.com/review.html",
+   "themes": [
+    "payment_failure",
+    "dispute_chargeback"
+   ],
+   "user_type": "payer",
+   "rating": null,
+   "summary": "Two transfers went to a wrong recipient after a mistyped account detail and the sender seeks a refund.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv044",
+   "company": "PayPal",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-10-25",
+   "url": "https://paypal.pissedconsumer.com/review.html",
+   "themes": [
+    "fraud_scam",
+    "support_unresponsive"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Reports a hacked account with large loss and says fraud help was inadequate.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv045",
+   "company": "PayPal",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-10-23",
+   "url": "https://paypal.pissedconsumer.com/review.html",
+   "themes": [
+    "refund_delay",
+    "support_unresponsive"
+   ],
+   "user_type": "buyer",
+   "rating": null,
+   "summary": "Waiting a long time for a refund and says the company reports not receiving documents already sent.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv046",
+   "company": "PayPal",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-10-01",
+   "url": "https://paypal.pissedconsumer.com/review.html",
+   "themes": [
+    "account_suspension",
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "rating": 2,
+   "summary": "Account closed for inactivity and balance removed; the review was later updated saying funds were returned after regulator contact.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv047",
+   "company": "PayPal",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-09-30",
+   "url": "https://paypal.pissedconsumer.com/review.html",
+   "themes": [
+    "fraud_scam",
+    "dispute_chargeback"
+   ],
+   "user_type": "payer",
+   "rating": 3,
+   "summary": "Unrecognised direct debit of a few hundred pounds with no matching activity record.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv048",
+   "company": "PayPal",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-09-24",
+   "url": "https://paypal.pissedconsumer.com/review.html",
+   "themes": [
+    "account_suspension"
+   ],
+   "user_type": "unknown",
+   "rating": null,
+   "summary": "Old personal account restricted and a new business account cannot be opened.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv049",
+   "company": "PayPal",
+   "source": "pissedconsumer",
+   "community": "pissedconsumer",
+   "date": "2026-07-03",
+   "url": "https://paypal.pissedconsumer.com/review.html",
+   "themes": [
+    "dispute_chargeback",
+    "integration_api"
+   ],
+   "user_type": "buyer",
+   "rating": 1,
+   "summary": "Says a billing agreement auto-charged a large travel booking and the dispute was denied.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rv050",
+   "company": "PayPal",
+   "source": "sitejabber",
+   "community": "sitejabber",
+   "date": "2026-11-19",
+   "url": "https://www.sitejabber.com/reviews/paypal.com",
+   "themes": [
+    "dispute_chargeback"
+   ],
+   "user_type": "buyer",
+   "rating": 1,
+   "summary": "Buyer says a dispute and appeal over a service payment were closed in the seller's favour.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv051",
+   "company": "PayPal",
+   "source": "sitejabber",
+   "community": "sitejabber",
+   "date": "2026-10-26",
+   "url": "https://www.sitejabber.com/reviews/paypal.com",
+   "themes": [
+    "dispute_chargeback",
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "rating": 1,
+   "summary": "Seller says protection claim for a lost international parcel was denied and refund plus a fee were taken.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv052",
+   "company": "PayPal",
+   "source": "sitejabber",
+   "community": "sitejabber",
+   "date": "2026-08-08",
+   "url": "https://www.sitejabber.com/reviews/paypal.com",
+   "themes": [
+    "account_suspension",
+    "settlement_hold"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Long-time user says a refund was held after an account was flagged as linked to another, causing an overdraft.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv053",
+   "company": "PayPal",
+   "source": "sitejabber",
+   "community": "sitejabber",
+   "date": "2026-07-10",
+   "url": "https://www.sitejabber.com/reviews/paypal.com",
+   "themes": [
+    "fraud_scam",
+    "support_unresponsive"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Fraud investigation allegedly took over six weeks and resolved only after a federal regulator complaint.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv054",
+   "company": "PayPal",
+   "source": "sitejabber",
+   "community": "sitejabber",
+   "date": "2026-03-27",
+   "url": "https://www.sitejabber.com/reviews/paypal.com",
+   "themes": [
+    "refund_delay"
+   ],
+   "user_type": "buyer",
+   "rating": 1,
+   "summary": "Store returns of orders paid by balance were not refunded.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv055",
+   "company": "PayPal",
+   "source": "sitejabber",
+   "community": "sitejabber",
+   "date": "2026-02-16",
+   "url": "https://www.sitejabber.com/reviews/paypal.com",
+   "themes": [
+    "fraud_scam",
+    "support_unresponsive"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Long-time user says support no longer helps and favours scammers.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv056",
+   "company": "PayPal",
+   "source": "sitejabber",
+   "community": "sitejabber",
+   "date": "2026-02-10",
+   "url": "https://www.sitejabber.com/reviews/paypal.com",
+   "themes": [
+    "dispute_chargeback",
+    "emi_offer"
+   ],
+   "user_type": "buyer",
+   "rating": 1,
+   "summary": "Buyer says a defective item claim was decided in their favour but pay-in-3 instalments continued during the seller appeal window.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv057",
+   "company": "PayPal",
+   "source": "sitejabber",
+   "community": "sitejabber",
+   "date": "2026-01-14",
+   "url": "https://www.sitejabber.com/reviews/paypal.com",
+   "themes": [
+    "refund_delay",
+    "support_unresponsive"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Requested cheque for credit balance not received after about two months.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv058",
+   "company": "PayPal",
+   "source": "sitejabber",
+   "community": "sitejabber",
+   "date": "2025-12-03",
+   "url": "https://www.sitejabber.com/reviews/paypal.com",
+   "themes": [
+    "dispute_chargeback",
+    "fraud_scam"
+   ],
+   "user_type": "buyer",
+   "rating": 1,
+   "summary": "Says a dispute was decided for a seller alleged to be a scammer despite limited evidence.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv059",
+   "company": "PayPal",
+   "source": "sitejabber",
+   "community": "sitejabber",
+   "date": "2025-11-24",
+   "url": "https://www.sitejabber.com/reviews/paypal.com",
+   "themes": [
+    "fraud_scam",
+    "dispute_chargeback",
+    "support_unresponsive"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Unauthorised digital-item payment; user says case closed without explanation and had to dispute with the bank.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv060",
+   "company": "PayPal",
+   "source": "sitejabber",
+   "community": "sitejabber",
+   "date": "2025-11-17",
+   "url": "https://www.sitejabber.com/reviews/paypal.com",
+   "themes": [
+    "fraud_scam"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Says there was no help after being scammed.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv061",
+   "company": "PayPal",
+   "source": "sitejabber",
+   "community": "sitejabber",
+   "date": "2025-11-10",
+   "url": "https://www.sitejabber.com/reviews/paypal.com",
+   "themes": [
+    "refund_delay",
+    "dispute_chargeback",
+    "support_unresponsive"
+   ],
+   "user_type": "payer",
+   "rating": 1,
+   "summary": "Auto-renewal charge dispute unresolved for over a month with no supervisor callback.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv062",
+   "company": "PayPal",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2026-01-01",
+   "url": "https://www.consumercomplaints.in/search/paypal",
+   "themes": [
+    "settlement_hold",
+    "account_suspension"
+   ],
+   "user_type": "freelancer",
+   "rating": null,
+   "summary": "Indian user says account restricted and balance held for 180 days with no way to withdraw (date not shown; approximate).",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv063",
+   "company": "PayPal",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2026-01-01",
+   "url": "https://www.consumercomplaints.in/search/paypal",
+   "themes": [
+    "account_suspension",
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "New user says all payments went on hold after the first transfer despite verified documents (date not shown).",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "rv064",
+   "company": "PayPal",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in",
+   "date": "2026-01-01",
+   "url": "https://www.consumercomplaints.in/search/paypal",
+   "themes": [
+    "account_suspension"
+   ],
+   "user_type": "merchant",
+   "rating": null,
+   "summary": "Online shop seller says account was permanently limited twice in one month (date not shown).",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  }
+ ],
+ "aggregates": [
+  {
+   "company": "Razorpay",
+   "site": "pissedconsumer",
+   "rating": 1.7,
+   "review_count": 489,
+   "as_of": "2026-12-04",
+   "url": "https://razorpay.pissedconsumer.com/review.html",
+   "star_counts": {
+    "5": 53,
+    "4": 17,
+    "3": 21,
+    "2": 26,
+    "1": 446
+   },
+   "note": "page says 489 reviews; star filter counts sum higher; 84% negative per site"
+  },
+  {
+   "company": "Pine Labs",
+   "site": "pissedconsumer",
+   "rating": 1.0,
+   "review_count": 5,
+   "as_of": "2026-11-24",
+   "url": "https://pine-labs.pissedconsumer.com/review.html",
+   "star_counts": {
+    "5": 0,
+    "4": 0,
+    "3": 0,
+    "2": 0,
+    "1": 8
+   },
+   "note": "header says 5 reviews, filter shows 8 one-star"
+  },
+  {
+   "company": "PayPal",
+   "site": "pissedconsumer",
+   "rating": 1.9,
+   "review_count": 3210,
+   "as_of": "2026-12-05",
+   "url": "https://paypal.pissedconsumer.com/review.html",
+   "star_counts": {
+    "5": 516,
+    "4": 253,
+    "3": 367,
+    "2": 558,
+    "1": 2726
+   }
+  },
+  {
+   "company": "PayPal",
+   "site": "sitejabber (smartcustomer)",
+   "rating": 1.3,
+   "review_count": 2135,
+   "as_of": "2026-12-05",
+   "url": "https://www.sitejabber.com/reviews/paypal.com",
+   "pct_1star": 78,
+   "pct_2star": 6
+  },
+  {
+   "company": "Razorpay",
+   "site": "sitejabber (smartcustomer)",
+   "rating": 2.5,
+   "review_count": 4,
+   "as_of": "2026-12-05",
+   "url": "https://www.sitejabber.com/reviews/razorpay.com",
+   "note": "unclaimed page, tiny sample, mostly 2023"
+  },
+  {
+   "company": "Pine Labs",
+   "site": "sitejabber (smartcustomer)",
+   "rating": 0,
+   "review_count": 0,
+   "as_of": "2026-12-05",
+   "url": "https://www.sitejabber.com/reviews/pinelabs.com",
+   "note": "no reviews"
+  },
+  {
+   "company": "Razorpay",
+   "site": "consumercomplaints.in",
+   "rating": null,
+   "review_count": 7208,
+   "as_of": "2026-12-05",
+   "url": "https://www.consumercomplaints.in/search/razorpay",
+   "note": "search match count for razorpay, not a company rating"
+  },
+  {
+   "company": "PayPal",
+   "site": "consumercomplaints.in",
+   "rating": null,
+   "review_count": 1202,
+   "as_of": "2026-12-05",
+   "url": "https://www.consumercomplaints.in/search/paypal",
+   "note": "search match count"
+  },
+  {
+   "company": "Pine Labs",
+   "site": "consumercomplaints.in",
+   "rating": null,
+   "review_count": 97,
+   "as_of": "2026-12-05",
+   "url": "https://www.consumercomplaints.in/search/pine-labs",
+   "note": "search match count, includes related brands"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "PissedConsumer shows 84% negative for Razorpay and 100% negative for Pine Labs",
+   "value": "",
+   "source_url": "",
+   "as_of": "",
+   "verified": false
+  },
+  {
+   "claim": "Sitejabber PayPal 78% one-star",
+   "value": "",
+   "source_url": "",
+   "as_of": "",
+   "verified": false
+  },
+  {
+   "claim": "PissedConsumer user-reported complaints are unverified and not judged",
+   "value": "",
+   "source_url": "",
+   "as_of": "",
+   "verified": false
+  }
+ ],
+ "blocked": [
+  "trustpilot: verification interstitial for all three companies",
+  "mouthshut: Cloudflare challenge",
+  "bbb.org: Cloudflare challenge on profile; search results did not render",
+  "complaintsboard: guessed company URLs 404, search not usable"
+ ],
+ "limits": "Snippet-only records mostly from consumercomplaints.in; some cc dates not shown (approximated, flagged in summary) or older than 2025; Pine Labs has few 2026 reviews; no company replies seen; PissedConsumer counts internally inconsistent; self-selected complaint sites skew negative."
+}

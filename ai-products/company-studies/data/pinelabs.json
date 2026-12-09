@@ -1,0 +1,914 @@
+{
+ "company": "Pine Labs",
+ "collected": "2026-12-05",
+ "method": "Agent Reach Reddit public-web search, 40 queries in batch 1 (59 unique threads returned, 31 judged actually about Pine Labs); a second batch of 42 queries was blocked by a Reddit rate limit (about 55 minute wait) and not retried. Obscura fetch of consumercomplaints.in company pages (21 complaints recorded); Trustpilot, MouthShut blocked by bot checks and not bypassed; old.reddit login-walled; WebSearch and WebFetch for company facts. Reddit records are search-result snippets (post body and top comments), not full thread reads. Duplicate crosspost of one thread counted once.",
+ "records": [
+  {
+   "id": "pl001",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2024-09-05",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1f9odoi/pinelabs_hidden_charges/",
+   "themes": [
+    "fees_pricing",
+    "emi_offer"
+   ],
+   "user_type": "payer",
+   "summary": "A card holder says a store added roughly 2.5% on top of a cost EMI sale made on a Pine Labs POS and asks whether that is legitimate; replies say it is the merchant passing on its charges.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl002",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2026-08-20",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1vtp8pe/emi_conversion_doubt/",
+   "themes": [
+    "emi_offer",
+    "fees_pricing"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer questions a low-cost EMI on a Pine Labs terminal, saying the processing fee and the stated interest cashback leave the effective cost unclear.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl003",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2025-02-23",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1iw5i9q/confused_regarding_low_cost_emi/",
+   "themes": [
+    "emi_offer",
+    "fees_pricing"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer mistook a low-cost EMI for a no-cost one and asks what must be paid beyond processing fee and GST on interest.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl004",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2025-05-11",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1kk6li4/confusion_on_emi_payment_via_pinelabs_machine/",
+   "themes": [
+    "emi_offer",
+    "fees_pricing"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer asks why the amount authorised on a card for a no-cost EMI at a store was higher than the loan booking amount and whether interest applies on top.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl005",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2026-03-02",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1rixffs/iphone_17_no_cost_emi_via_pine_labs_at_vijay/",
+   "themes": [
+    "emi_offer"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer on a Pine Labs no-cost EMI with an instant discount sees interest added and asks when it is credited back.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl006",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2025-04-01",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1jop8v7/regalia_gold_not_working_on_pine_labs/",
+   "themes": [
+    "payment_failure",
+    "device_hardware"
+   ],
+   "user_type": "payer",
+   "summary": "A card holder reports a premium credit card suddenly erroring on a Pine Labs machine during a large payment.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl007",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2024-04-06",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1bxaq8r/hdfc_regalia_payment_problems_with_pine_lab/",
+   "themes": [
+    "payment_failure",
+    "device_hardware"
+   ],
+   "user_type": "payer",
+   "summary": "A card holder says one bank's premium card has repeatedly failed on chip and tap at merchants using Pine Labs machines for about two months (2024).",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl008",
+   "source": "reddit",
+   "community": "r/LegalAdviceIndia",
+   "date": "2026-09-30",
+   "url": "https://www.reddit.com/r/LegalAdviceIndia/comments/1wucexh/pine_labs_refusing_to_honor_signed_contract_po/",
+   "themes": [
+    "other",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A shop owner claims Pine Labs has not enabled international card acceptance for over nine months despite a signed order that included it, and escalations keep shifting reasons.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl009",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2025-09-01",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1n5fnwd/payment_debited_for_a_failed_transaction/",
+   "themes": [
+    "refund_delay",
+    "dispute_chargeback",
+    "payment_failure"
+   ],
+   "user_type": "payer",
+   "summary": "A card holder says a payment-link transaction debited but the POS session expired, and merchant, Pine Labs and bank each point to another party with no reversal yet.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl010",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2026-03-19",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1ry77ij/axis_bank_ace_card_emi_via_pine_labs_not_showing/",
+   "themes": [
+    "emi_offer"
+   ],
+   "user_type": "payer",
+   "summary": "A cardholder says an in-store EMI sale on a Pine Labs machine showed as a full-amount purchase on the next statement and asks whether to pay it.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl011",
+   "source": "reddit",
+   "community": "r/LegalAdviceIndia",
+   "date": "2026-04-08",
+   "url": "https://www.reddit.com/r/LegalAdviceIndia/comments/1sfowz1/failed_pos_transaction_refund_not_received/",
+   "themes": [
+    "refund_delay",
+    "payment_failure",
+    "dispute_chargeback"
+   ],
+   "user_type": "payer",
+   "summary": "A person reports a large POS payment marked failed/reversed at a store but debited from the bank; the bank dispute is quoted at 30 to 120 days.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl012",
+   "source": "reddit",
+   "community": "r/stock_trading_India",
+   "date": "2025-12-12",
+   "url": "https://www.reddit.com/r/stock_trading_India/comments/1pkru83/pine_labs_enters_its_marginexpansion_era_but/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "investor",
+   "summary": "A long investment write-up argues Pine Labs is a payments infrastructure platform with software leverage rather than just a POS firm.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl013",
+   "source": "reddit",
+   "community": "r/Zoho",
+   "date": "2026-03-25",
+   "url": "https://www.reddit.com/r/Zoho/comments/1s3fdq1/pine_labs_statement_reconciliation/",
+   "themes": [
+    "integration_api"
+   ],
+   "user_type": "merchant",
+   "summary": "A retailer using Pine Labs at stores says importing its statement into accounting software forces manual matching of hundreds of transactions.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl014",
+   "source": "reddit",
+   "community": "r/DoBaniye",
+   "date": "2026-06-15",
+   "url": "https://www.reddit.com/r/DoBaniye/comments/1u6gs5x/bought_a_physical_amazon_pay_gift_card_issued_by/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer says a physical gift card issued by Pine Labs cannot be redeemed on a shopping account and shows an error.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl015",
+   "source": "reddit",
+   "community": "r/IPO_India",
+   "date": "2025-11-11",
+   "url": "https://www.reddit.com/r/IPO_India/comments/1ou7xc7/what_happened_to_pine_labs_ipo/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "investor",
+   "summary": "An investor remarks that the IPO was only thinly subscribed days before listing; replies are sceptical of the valuation.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl016",
+   "source": "reddit",
+   "community": "r/IndiaBusiness",
+   "date": "2026-04-03",
+   "url": "https://www.reddit.com/r/IndiaBusiness/comments/1sb9qw1/pine_labs_pos_for_no_cost_emis/",
+   "themes": [
+    "emi_offer",
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "A small retailer weighing a Pine Labs POS at a one-time fee mainly for no-cost EMI asks what a bank-issued terminal ID means.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl017",
+   "source": "reddit",
+   "community": "r/thrissur",
+   "date": "2026-01-25",
+   "url": "https://www.reddit.com/r/thrissur/comments/1qm7d3k/extra_charges_for_credit_card_payments/",
+   "themes": [
+    "fees_pricing"
+   ],
+   "user_type": "payer",
+   "summary": "A shopper says a small card tap was debited about 2% more than billed and was told it was a Pine Labs machine processing charge.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl018",
+   "source": "reddit",
+   "community": "r/hyderabad",
+   "date": "2024-02-24",
+   "url": "https://www.reddit.com/r/hyderabad/comments/1ayof27/what_is_the_best_pos_card_machine_available_in/",
+   "themes": [
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "A clinic owner (2024) is confused about POS machine rentals and charges across providers including Pine Labs.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl019",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2026-08-08",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1visdzx/gift_card_via_zepto_stuck/",
+   "themes": [
+    "support_unresponsive",
+    "other"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer of a large gift card says activation failed and multiple support emails and calls to Pine Labs got no response.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl020",
+   "source": "reddit",
+   "community": "r/CreditCardIndia",
+   "date": "2025-11-22",
+   "url": "https://www.reddit.com/r/CreditCardIndia/comments/1p43u72/sbi_cashback_not_giving_cashback_on_amazon_gift/",
+   "themes": [
+    "emi_offer"
+   ],
+   "user_type": "payer",
+   "summary": "A card holder says cashback has not credited on gift card purchases where the seller shows as Pine Labs and asks if others see the same.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl021",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2025-10-24",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1of3g1p/help_sbi_cb_cc/",
+   "themes": [
+    "payment_failure",
+    "emi_offer"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer cannot pay through a Pine Labs payment link to earn card cashback at a store and the store only offers another QR.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl022",
+   "source": "reddit",
+   "community": "r/MicrosoftRewardsIndia",
+   "date": "2025-02-04",
+   "url": "https://www.reddit.com/r/MicrosoftRewardsIndia/comments/1ihepq4/got_an_email_regarding_availability_of_amazon/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "payer",
+   "summary": "A rewards user shares a reply from a gift-card business (owned by Pine Labs per the post) about supply of a gift card.",
+   "company_reply_visible": "true",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl023",
+   "source": "reddit",
+   "community": "r/MicrosoftRewardsIndia",
+   "date": "2026-05-01",
+   "url": "https://www.reddit.com/r/MicrosoftRewardsIndia/comments/1t0n7se/stop_spreading_fake_info/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "unknown",
+   "summary": "A thread disputes claims that a rewards programme stopped gift-card supply, noting vouchers are sourced via Pine Labs.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl024",
+   "source": "reddit",
+   "community": "r/IPO_India",
+   "date": "2025-11-14",
+   "url": "https://www.reddit.com/r/IPO_India/comments/1owmlxg/pine_labs_listing_at_950/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "investor",
+   "summary": "Investors react on listing day to a muted debut for the stock.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl025",
+   "source": "reddit",
+   "community": "r/IPO_India",
+   "date": "2025-11-14",
+   "url": "https://www.reddit.com/r/IPO_India/comments/1ownt8g/pine_labs_listed_at_95_gain_now_at_2534/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "investor",
+   "summary": "Investors discuss the listing-day gain fading and some sold.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl026",
+   "source": "reddit",
+   "community": "r/IndianStockMarket",
+   "date": "2025-11-15",
+   "url": "https://www.reddit.com/r/IndianStockMarket/comments/1oy053a/whats_your_views_on_pinelabs/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "investor",
+   "summary": "Traders debate whether the stock heads toward 300 or back to 200 after a muted listing.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl027",
+   "source": "reddit",
+   "community": "r/IndianMarketUpdate",
+   "date": "2025-11-17",
+   "url": "https://www.reddit.com/r/IndianMarketUpdate/comments/1ozl4so/pine_labs_soars_29_in_bumper_debut_shrugging_off/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "investor",
+   "summary": "A news repost says shares jumped intraday on debut at about a 3.6 billion dollar valuation.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl028",
+   "source": "reddit",
+   "community": "r/IPO_India",
+   "date": "2025-11-15",
+   "url": "https://www.reddit.com/r/IPO_India/comments/1oxl56s/232_shares_of_pine_labs_hold_or_sell/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "investor",
+   "summary": "A new shareholder asks whether to hold or sell after the listing-day swing.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl029",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2026-07-06",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1up8649/pinelabs_issue_icici_credit_card_emi/",
+   "themes": [
+    "emi_offer"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer reports a problem with a no-cost EMI plus discount purchase on a Pine Labs POS using a co-branded card; the snippet is cut off before details.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl030",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2026-08-17",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1vqnbxf/lifestyle_vega_city_blr_converted_my_3k_shopping/",
+   "themes": [
+    "payment_failure",
+    "emi_offer",
+    "refund_delay"
+   ],
+   "user_type": "payer",
+   "summary": "A shopper says a POS hung for ten minutes, the money was debited, and later the bank received an EMI conversion request and quotes foreclosure charges.",
+   "company_reply_visible": "false",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl031",
+   "source": "reddit",
+   "community": "r/CreditCardsIndia",
+   "date": "2026-02-18",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/comments/1r7wy2c/seller_asking_to_take_ncemi_refund_in_bank_account/",
+   "themes": [
+    "refund_delay",
+    "emi_offer"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer says a reseller claims the Pine Labs payment was not received and offers a refund to a bank account rather than the card used for no-cost EMI.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl032",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2025-11-27",
+   "url": "https://www.consumercomplaints.in/bycompany/pine-labs-a141775.html",
+   "themes": [
+    "dispute_chargeback"
+   ],
+   "user_type": "merchant",
+   "summary": "A business owner says their account was debited twice small amounts despite not using Pine Labs for years; the complaint is marked resolved.",
+   "company_reply_visible": "true",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl033",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2022-05-18",
+   "url": "https://www.consumercomplaints.in/bycompany/pine-labs-a141775.html",
+   "themes": [
+    "device_hardware",
+    "fees_pricing",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant says Pine Labs ignores a request to take back a POS and bills a revised plan plus charges.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl034",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2022-04-13",
+   "url": "https://www.consumercomplaints.in/bycompany/pine-labs-a141775.html",
+   "themes": [
+    "fees_pricing",
+    "dispute_chargeback"
+   ],
+   "user_type": "merchant",
+   "summary": "A person alleges money is being deducted via a bank mandate misused by Pine Labs.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl035",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2022-01-25",
+   "url": "https://www.consumercomplaints.in/bycompany/pine-labs-a141775.html",
+   "themes": [
+    "settlement_hold",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A business says two UPI payments were not settled and support kept deferring after an escalation promise.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl036",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2021-08-26",
+   "url": "https://www.consumercomplaints.in/bycompany/pine-labs-a141775.html",
+   "themes": [
+    "emi_offer"
+   ],
+   "user_type": "payer",
+   "summary": "A customer says a bank cashback tied to an EMI at a showroom was not received after 90 days.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl037",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2019-02-12",
+   "url": "https://www.consumercomplaints.in/bycompany/pine-labs-a141775.html",
+   "themes": [
+    "device_hardware",
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant says a card machine kept failing, a high repair fee was demanded, and wants to surrender it.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl038",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2018-11-01",
+   "url": "https://www.consumercomplaints.in/bycompany/pine-labs-a141775.html",
+   "themes": [
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant says a request to change the settlement bank account stayed unresolved for weeks.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl039",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2018-07-27",
+   "url": "https://www.consumercomplaints.in/bycompany/pine-labs-a141775.html",
+   "themes": [
+    "fraud_scam"
+   ],
+   "user_type": "merchant",
+   "summary": "A shop proprietor alleges a card machine was issued in the shop's name to another person without consent.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl040",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2012-11-27",
+   "url": "https://www.consumercomplaints.in/bycompany/pine-labs-a141775.html",
+   "themes": [
+    "emi_offer"
+   ],
+   "user_type": "payer",
+   "summary": "A buyer says merchant EMI conversion was not done on two card purchases; marked resolved (very old).",
+   "company_reply_visible": "true",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "pl041",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2023-03-18",
+   "url": "https://www.consumercomplaints.in/bycompany/pine-labs-a141775.html",
+   "themes": [
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant says the sales pitch of a low-cost machine with free rent did not match the monthly deductions.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl042",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2022-03-07",
+   "url": "https://www.consumercomplaints.in/bycompany/pine-labs-a141775.html",
+   "themes": [
+    "device_hardware",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant says a device bought with advance payment was not activated for over two months despite repeated calls.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl043",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2022-02-23",
+   "url": "https://www.consumercomplaints.in/bycompany/pine-labs-a141775.html",
+   "themes": [
+    "fees_pricing",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant says billing continued long after service was cancelled and the device returned.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl044",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2022-02-19",
+   "url": "https://www.consumercomplaints.in/bycompany/pine-labs-a141775.html",
+   "themes": [
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant says support cannot help and no GST invoice or complaint form is provided.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl045",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2022-01-19",
+   "url": "https://www.consumercomplaints.in/bycompany/pine-labs-a141775.html",
+   "themes": [
+    "device_hardware"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant reports a terminal ID not working for 45 days.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl046",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2021-12-27",
+   "url": "https://www.consumercomplaints.in/bycompany/pine-labs-a141775.html",
+   "themes": [
+    "emi_offer",
+    "other"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant says a sales agent wrongly claimed customers could buy on EMI with an ID-based scheme.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl047",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2023-07-10",
+   "url": "https://www.consumercomplaints.in/bycompany/pinelabs-a476904.html",
+   "themes": [
+    "fees_pricing",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant says a no-lock-in promise was contradicted by a one-year lock-in and de-install fee, and rent kept accruing.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl048",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2022-04-14",
+   "url": "https://www.consumercomplaints.in/bycompany/pinelabs-a476904.html",
+   "themes": [
+    "settlement_hold",
+    "support_unresponsive"
+   ],
+   "user_type": "merchant",
+   "summary": "A business says a QR payment shown successful to the customer never reached its account.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl049",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2022-02-11",
+   "url": "https://www.consumercomplaints.in/bycompany/pinelabs-a476904.html",
+   "themes": [
+    "refund_delay",
+    "dispute_chargeback"
+   ],
+   "user_type": "payer",
+   "summary": "A customer says a double payment at a store was not returned and parties redirected each other; marked resolved.",
+   "company_reply_visible": "true",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl050",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2021-09-23",
+   "url": "https://www.consumercomplaints.in/bycompany/pinelabs-a476904.html",
+   "themes": [
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant says a debit card swipe was charged far above the expected small percentage.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl051",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2021-04-09",
+   "url": "https://www.consumercomplaints.in/bycompany/pinelabs-a476904.html",
+   "themes": [
+    "settlement_hold",
+    "emi_offer"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant says a high-value debit-card EMI sale was not credited weeks later.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full post"
+  },
+  {
+   "id": "pl052",
+   "source": "consumercomplaints.in",
+   "community": "consumercomplaints.in company pages",
+   "date": "2020-02-11",
+   "url": "https://www.consumercomplaints.in/bycompany/pinelabs-a476904.html",
+   "themes": [
+    "settlement_hold"
+   ],
+   "user_type": "merchant",
+   "summary": "A merchant reports a credit card settlement problem; the snippet is cut off.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Latest quarter revenue from operations (Q2 FY27)",
+   "value": "Rs 806.2 crore, +24% YoY, +9% QoQ",
+   "source_url": "https://inc42.com/buzz/pine-labs-q2-profit-jumps-over-6x-yoy-to-%E2%82%B938-6-cr-revenue-rises-24/",
+   "as_of": "quarter ended 2026-09-30",
+   "verified": true
+  },
+  {
+   "claim": "Latest quarter PAT (Q2 FY27)",
+   "value": "Rs 38.6 crore vs Rs 6 crore a year ago and Rs 19.6 crore in Q1 FY27",
+   "source_url": "https://inc42.com/buzz/pine-labs-q2-profit-jumps-over-6x-yoy-to-%E2%82%B938-6-cr-revenue-rises-24/",
+   "as_of": "quarter ended 2026-09-30",
+   "verified": true
+  },
+  {
+   "claim": "Adjusted EBITDA Q2 FY27",
+   "value": "Rs 215.5 crore, 19.2% margin (another outlet gave Rs 155 crore; treat as unresolved vs company release)",
+   "source_url": "https://inc42.com/buzz/pine-labs-q2-profit-jumps-over-6x-yoy-to-%E2%82%B938-6-cr-revenue-rises-24/",
+   "as_of": "quarter ended 2026-09-30",
+   "verified": true
+  },
+  {
+   "claim": "Segment revenue Q2 FY27",
+   "value": "DITP Rs 440.1 crore (+21%); AIP (issuing and acquiring platform) Rs 274.6 crore (+30%); subscription 27% of revenue",
+   "source_url": "https://inc42.com/buzz/pine-labs-q2-profit-jumps-over-6x-yoy-to-%E2%82%B938-6-cr-revenue-rises-24/",
+   "as_of": "quarter ended 2026-09-30",
+   "verified": true
+  },
+  {
+   "claim": "GTV and transactions Q2 FY27",
+   "value": "GTV about Rs 4.45 lakh crore ($46.5 bn); 229 crore transactions",
+   "source_url": "https://inc42.com/buzz/pine-labs-q2-profit-jumps-over-6x-yoy-to-%E2%82%B938-6-cr-revenue-rises-24/",
+   "as_of": "quarter ended 2026-09-30",
+   "verified": true
+  },
+  {
+   "claim": "Merchants and digital checkout points",
+   "value": "11.6 lakh merchants (+13% YoY); 2.23 lakh DCPs (+17%)",
+   "source_url": "https://inc42.com/buzz/pine-labs-q2-profit-jumps-over-6x-yoy-to-%E2%82%B938-6-cr-revenue-rises-24/",
+   "as_of": "2026-09-30",
+   "verified": true
+  },
+  {
+   "claim": "Flow-based monetisation",
+   "value": "Flow, affordability and online payments monetise over 29% of DITP GTV vs 15% a year earlier",
+   "source_url": "https://inc42.com/buzz/pine-labs-q2-profit-jumps-over-6x-yoy-to-%E2%82%B938-6-cr-revenue-rises-24/",
+   "as_of": "quarter ended 2026-09-30",
+   "verified": true
+  },
+  {
+   "claim": "Geographic split / international",
+   "value": "International about 15% of revenue, 22+ markets, Southeast Asia revenue +40% YoY",
+   "source_url": "https://inc42.com/buzz/pine-labs-q2-profit-jumps-over-6x-yoy-to-%E2%82%B938-6-cr-revenue-rises-24/",
+   "as_of": "quarter ended 2026-09-30",
+   "verified": true
+  },
+  {
+   "claim": "Balance sheet and cash",
+   "value": "Net cash Rs 2,345 crore; operating cash flow Rs 350 crore in the quarter",
+   "source_url": "https://inc42.com/buzz/pine-labs-q2-profit-jumps-over-6x-yoy-to-%E2%82%B938-6-cr-revenue-rises-24/",
+   "as_of": "2026-09-30",
+   "verified": true
+  },
+  {
+   "claim": "UPI strategy",
+   "value": "75-77% of POS transactions are UPI; plan to deploy 10 lakh more soundboxes; UPI MDR framework deferred by NPCI",
+   "source_url": "https://inc42.com/buzz/pine-labs-q2-profit-jumps-over-6x-yoy-to-%E2%82%B938-6-cr-revenue-rises-24/",
+   "as_of": "quarter ended 2026-09-30",
+   "verified": true
+  },
+  {
+   "claim": "FY26 annual revenue and profit",
+   "value": "Revenue Rs 2,710.59 crore (+19%); PAT Rs 112.51 crore vs loss Rs 145.49 crore in FY25",
+   "source_url": "https://yourstory.com/2026/05/pine-labs-reports-rs-59-crore-net-profit-in-q4",
+   "as_of": "FY ended 2026-03-31",
+   "verified": true
+  },
+  {
+   "claim": "Q4 FY26 revenue and PAT",
+   "value": "Revenue Rs 700.51 crore (+17%); PAT Rs 59.36 crore vs loss Rs 28.91 crore",
+   "source_url": "https://yourstory.com/2026/05/pine-labs-reports-rs-59-crore-net-profit-in-q4",
+   "as_of": "quarter ended 2026-03-31",
+   "verified": true
+  },
+  {
+   "claim": "FY26 GTV",
+   "value": "$194 billion, +50% YoY",
+   "source_url": "https://yourstory.com/2026/05/pine-labs-reports-rs-59-crore-net-profit-in-q4",
+   "as_of": "FY ended 2026-03-31",
+   "verified": true
+  },
+  {
+   "claim": "FY26 international",
+   "value": "Revenue above Rs 400 crore, about 15% of total, up from 9% three years ago; 22 countries; partnered with OpenAI on agentic commerce",
+   "source_url": "https://yourstory.com/2026/05/pine-labs-reports-rs-59-crore-net-profit-in-q4",
+   "as_of": "FY ended 2026-03-31",
+   "verified": true
+  },
+  {
+   "claim": "Q2 FY26 (year-ago) revenue, PAT, GTV",
+   "value": "Revenue Rs 649.90 crore; PAT Rs 5.97 crore; GTV over $48.2 bn (Rs 4.24 lakh crore); international 17% of revenue",
+   "source_url": "https://yourstory.com/2025/12/pine-labs-posts-q2-profit-earnings-ipo-market-debut-lower-costs-margin-gains",
+   "as_of": "quarter ended 2025-09-30",
+   "verified": true
+  },
+  {
+   "claim": "Derived: GTV growth is slow vs revenue growth",
+   "value": "Q2 FY27 Rs 4.45 lakh crore vs Q2 FY26 Rs 4.24 lakh crore is about 5% YoY (my arithmetic from two different articles; definitions may differ)",
+   "source_url": "https://inc42.com/buzz/pine-labs-q2-profit-jumps-over-6x-yoy-to-%E2%82%B938-6-cr-revenue-rises-24/ ; https://yourstory.com/2025/12/pine-labs-posts-q2-profit-earnings-ipo-market-debut-lower-costs-margin-gains",
+   "as_of": "2026-09-30",
+   "verified": false
+  },
+  {
+   "claim": "Regulatory",
+   "value": "RBI imposed a Rs 3.10 lakh monetary penalty on Pine Labs Limited by order dated 2026-03-23 (seen only in search summary)",
+   "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62452",
+   "as_of": "2026-03-23",
+   "verified": false
+  },
+  {
+   "claim": "IPO",
+   "value": "RHP dated 2025-10-31; fresh issue up to Rs 2,080 crore plus OFS up to 8.23 crore shares; listed mid-Nov 2025 (search summary only)",
+   "source_url": "https://inc42.com/buzz/pine-labs-ipo-to-open-on-nov-7-cuts-issue-size",
+   "as_of": "2025-11",
+   "verified": false
+  },
+  {
+   "claim": "Competitors",
+   "value": "Press names Razorpay, Paytm and PhonePe in India (search summary only; RHP competitor section not read)",
+   "source_url": "https://techcrunch.com/2025/11/03/pine-labs-aims-to-take-indian-fintech-global-even-as-it-cuts-valuation-for-ipo/",
+   "as_of": "2025-11-03",
+   "verified": false
+  },
+  {
+   "claim": "Plural gateway / issuer products",
+   "value": "Not found in any page I read; no verified figure",
+   "source_url": "",
+   "as_of": "",
+   "verified": false
+  },
+  {
+   "claim": "Primary filings",
+   "value": "Pine Labs IR/NSE/BSE pages were not reachable (pinelabs.com/investors returned 404); figures come from media write-ups of results, not the company release",
+   "source_url": "",
+   "as_of": "2026-12-05",
+   "verified": false
+  }
+ ],
+ "limits": "Small sample (about 52). Reddit skews to credit-card-holder communities (r/CreditCardsIndia) so payer EMI and offer confusion is over-represented and merchant voice is thin. Consumer-complaint records are mostly 2018-2023 (only one from 2025), so they show historic patterns, not current ones. Nothing about settlement holds or account suspension in 2025-26 was found on Reddit; absence here is not evidence of absence. Many EMI posts are confusion about no-cost EMI mechanics that may be bank or merchant behaviour, not Pine Labs fault. Company replies are rarely visible. No Twitter/X, Google Play or app-store reviews were reached. Financial facts come from media reports of results; outlets disagree on adjusted EBITDA and one quarterly revenue figure."
+}

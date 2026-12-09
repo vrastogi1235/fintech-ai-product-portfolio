@@ -1,0 +1,523 @@
+{
+ "platform": "regulators and courts",
+ "collected": "2026-12-05",
+ "method": "Indian Kanoon search pages and documents fetched by curl and read (Kerala SCDRC, Karnataka and Delhi HC orders read in full or in part); RBI press release read directly; FOS decision PDFs downloaded and read; other items from web search result summaries, marked snippet. Court party names omitted.",
+ "records": [
+  {
+   "id": "rg001",
+   "company": "Razorpay",
+   "source": "indiankanoon",
+   "community": "Kerala State Consumer Disputes Redressal Commission",
+   "date": "2023-08-07",
+   "url": "https://indiankanoon.org/doc/46873303/",
+   "themes": [
+    "payment_failure",
+    "settlement_hold",
+    "other"
+   ],
+   "user_type": "unknown",
+   "summary": "A merchant running an OTT business sought compensation from Razorpay for alleged delay in processing payments initiated by its customers; the district commission had set Razorpay ex parte for a late written version and Razorpay sought revision.",
+   "outcome": "Revision dismissed with no costs; the ex parte order stood. The order does not decide the merits of the delay claim.",
+   "company_reply_visible": "yes",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg002",
+   "company": "Razorpay",
+   "source": "indiankanoon",
+   "community": "Karnataka High Court",
+   "date": "2022-09-22",
+   "url": "https://indiankanoon.org/doc/34133847/",
+   "themes": [
+    "settlement_hold",
+    "fraud_scam",
+    "other"
+   ],
+   "user_type": "unknown",
+   "summary": "Razorpay challenged a police lien on its bank accounts of about Rs 6.75 crore in a cyber-crime investigation; the court examined how much of the frozen amount was tied to the disputed transactions.",
+   "outcome": "Petition allowed in part: lien upheld only for about Rs 1.62 crore, the rest ordered unmarked and released to Razorpay.",
+   "company_reply_visible": "yes",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg007",
+   "company": "Razorpay",
+   "source": "rbi",
+   "community": "RBI (reported by YourStory, Business Standard)",
+   "date": "2022-12-16",
+   "url": "https://yourstory.com/2022/12/razorpay-pine-labs-stripe-withhold-onboarding-new-merchants-audit-payment-aggregator",
+   "themes": [
+    "licensing_compliance"
+   ],
+   "user_type": "unknown",
+   "summary": "RBI asked Razorpay to pause onboarding new online merchants until it filed details for final payment aggregator authorisation; existing merchants unaffected.",
+   "outcome": "Razorpay confirmed the notice. Pause lasted roughly a year.",
+   "company_reply_visible": "yes",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg010",
+   "company": "Pine Labs",
+   "source": "rbi",
+   "community": "RBI press release",
+   "date": "2026-03-27",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62452",
+   "themes": [
+    "licensing_compliance"
+   ],
+   "user_type": "unknown",
+   "summary": "RBI penalised Pine Labs Rs 3.10 lakh for non-compliance with its prepaid payment instrument directions, found in an inspection covering July 2024 to May 2025 (order dated 2026-03-23; media report the lapse as KYC on full-KYC PPIs).",
+   "outcome": "Penalty imposed under PSS Act section 30(1) read with 26(6); RBI says it is without prejudice to other action.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg011",
+   "company": "Pine Labs",
+   "source": "rbi",
+   "community": "RBI (reported by YourStory)",
+   "date": "2022-12-16",
+   "url": "https://yourstory.com/2022/12/razorpay-pine-labs-stripe-withhold-onboarding-new-merchants-audit-payment-aggregator",
+   "themes": [
+    "licensing_compliance"
+   ],
+   "user_type": "unknown",
+   "summary": "Report that Pine Labs and Stripe could face the same onboarding hold as Razorpay and Cashfree; Pine Labs said it had received no such notice.",
+   "outcome": "No restriction on Pine Labs confirmed.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg012",
+   "company": "Pine Labs",
+   "source": "indiankanoon",
+   "community": "Karnataka High Court",
+   "date": "2024-06-18",
+   "url": "https://indiankanoon.org/doc/65678936/",
+   "themes": [
+    "settlement_hold",
+    "fraud_scam"
+   ],
+   "user_type": "unknown",
+   "summary": "Pine Labs contested the indemnity-bond condition a magistrate set for releasing money frozen in a cyber-crime investigation.",
+   "outcome": "Revision allowed; condition cut to a personal bond of Rs 57,950 plus one surety, other conditions kept.",
+   "company_reply_visible": "yes",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg014",
+   "company": "Pine Labs",
+   "source": "indiankanoon",
+   "community": "Delhi High Court",
+   "date": "2024-07-05",
+   "url": "https://indiankanoon.org/doc/75681395/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "unknown",
+   "summary": "Pine Labs challenged an income-tax reassessment; bench found it prima facie unable to sustain the reassessment.",
+   "outcome": "Notice issued and interim protection; listed for later hearing.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg017",
+   "company": "Pine Labs",
+   "source": "indiankanoon",
+   "community": "Delhi High Court",
+   "date": "2021-05-10",
+   "url": "https://indiankanoon.org/doc/132798238/",
+   "themes": [
+    "device_hardware",
+    "integration_api"
+   ],
+   "user_type": "unknown",
+   "summary": "Commercial dispute between Pine Labs and a device supplier under a 2017 agreement; court appointed a sole arbitrator.",
+   "outcome": "Arbitrator appointed. Similar orders: 21693600 (2021-05-10), 119786393 (2021-07-29), 18333967 (2022-04-07, jeweller merchant).",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg018",
+   "company": "Pine Labs",
+   "source": "indiankanoon",
+   "community": "Delhi High Court",
+   "date": "2022-04-07",
+   "url": "https://indiankanoon.org/doc/18333967/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "unknown",
+   "summary": "Pine Labs asked for an arbitrator in a dispute with a jewellery merchant over a 2018 agreement.",
+   "outcome": "Sole arbitrator appointed by consent.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg019",
+   "company": "PayPal",
+   "source": "indiankanoon",
+   "community": "Delhi High Court",
+   "date": "2021-01-12",
+   "url": "https://indiankanoon.org/doc/192502277/",
+   "themes": [
+    "licensing_compliance"
+   ],
+   "user_type": "unknown",
+   "summary": "PayPal Payments challenged an FIU-India order treating it as a reporting entity and imposing Rs 96 lakh penalty under the money-laundering law.",
+   "outcome": "Penalty stayed against a bank guarantee.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg020",
+   "company": "PayPal",
+   "source": "indiankanoon",
+   "community": "Delhi High Court",
+   "date": "2023-07-24",
+   "url": "https://indiankanoon.org/doc/181550705/",
+   "themes": [
+    "licensing_compliance"
+   ],
+   "user_type": "unknown",
+   "summary": "Final judgment on PayPal Payments' challenge to FIU-India's reporting-entity order and penalty.",
+   "outcome": "Partly allowed: PayPal is a payment system operator bound by PMLA duties, but the Rs 96 lakh penalty was quashed and the guarantee discharged.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg021",
+   "company": "PayPal",
+   "source": "indiankanoon",
+   "community": "Bombay High Court",
+   "date": "2024-08-13",
+   "url": "https://indiankanoon.org/doc/105814560/",
+   "themes": [
+    "other"
+   ],
+   "user_type": "unknown",
+   "summary": "PayPal Payments challenged a 2023 income-tax assessment, demand and penalty notices.",
+   "outcome": "Interim relief continued until final disposal.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg029",
+   "company": "PayPal",
+   "source": "fos",
+   "community": "UK Financial Ombudsman Service",
+   "date": "2024-08-16",
+   "url": "https://www.financial-ombudsman.org.uk/decision/DRN-4862746.pdf",
+   "themes": [
+    "account_suspension",
+    "settlement_hold"
+   ],
+   "user_type": "unknown",
+   "summary": "Account restricted and closed, funds held beyond the 180 days PayPal had stated. Date is the acceptance deadline; decision issued about a month earlier.",
+   "outcome": "Upheld in part: interest at 8% on the held funds and GBP 300 for distress.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg030",
+   "company": "PayPal",
+   "source": "fos",
+   "community": "UK Financial Ombudsman Service",
+   "date": "2024-12-10",
+   "url": "https://www.financial-ombudsman.org.uk/decision/DRN-5038521.pdf",
+   "themes": [
+    "account_suspension",
+    "dispute_chargeback"
+   ],
+   "user_type": "unknown",
+   "summary": "Business account restricted after an unusually high number of buyer claims; buyers refunded. Date is the acceptance deadline; decision issued about a month earlier.",
+   "outcome": "Not upheld; restriction consistent with the user agreement.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg031",
+   "company": "PayPal",
+   "source": "fos",
+   "community": "UK Financial Ombudsman Service",
+   "date": "2026-02-17",
+   "url": "https://www.financial-ombudsman.org.uk/decision/DRN-5965808.pdf",
+   "themes": [
+    "account_suspension",
+    "support_unresponsive"
+   ],
+   "user_type": "unknown",
+   "summary": "Account limited in June 2025 and poor service in resolving it. Date is the acceptance deadline; decision issued about a month earlier.",
+   "outcome": "Upheld: GBP 300 for distress and inconvenience.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg032",
+   "company": "PayPal",
+   "source": "fos",
+   "community": "UK Financial Ombudsman Service",
+   "date": "2022-12-05",
+   "url": "https://www.financial-ombudsman.org.uk/decision/DRN-3453093.pdf",
+   "themes": [
+    "account_suspension",
+    "settlement_hold"
+   ],
+   "user_type": "unknown",
+   "summary": "Business account permanently limited after review and money withheld. Date is the acceptance deadline; decision issued about a month earlier.",
+   "outcome": "Not upheld; user agreement allows the hold.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg033",
+   "company": "PayPal",
+   "source": "fos",
+   "community": "UK Financial Ombudsman Service",
+   "date": "2026-02-03",
+   "url": "https://www.financial-ombudsman.org.uk/decision/DRN-5796911.pdf",
+   "themes": [
+    "account_suspension",
+    "settlement_hold"
+   ],
+   "user_type": "unknown",
+   "summary": "New business account permanently limited within weeks and funds held up to 180 days. Date is the acceptance deadline; decision issued about a month earlier.",
+   "outcome": "Not upheld.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg034",
+   "company": "PayPal",
+   "source": "fos",
+   "community": "UK Financial Ombudsman Service",
+   "date": "2024-03-26",
+   "url": "https://www.financial-ombudsman.org.uk/decision/DRN-4449960.pdf",
+   "themes": [
+    "account_suspension"
+   ],
+   "user_type": "unknown",
+   "summary": "Account limitation and funds held for 180 days. Date is the acceptance deadline; decision issued about a month earlier.",
+   "outcome": "Not upheld.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg035",
+   "company": "PayPal",
+   "source": "fos",
+   "community": "UK Financial Ombudsman Service",
+   "date": "2026-05-07",
+   "url": "https://www.financial-ombudsman.org.uk/decision/DRN-5996562.pdf",
+   "themes": [
+    "settlement_hold"
+   ],
+   "user_type": "unknown",
+   "summary": "Reserve placed on a company's sales proceeds restricting access to funds. Date is the acceptance deadline; decision issued about a month earlier.",
+   "outcome": "Not upheld.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg036",
+   "company": "PayPal",
+   "source": "fos",
+   "community": "UK Financial Ombudsman Service",
+   "date": "2025-08-20",
+   "url": "https://www.financial-ombudsman.org.uk/decision/DRN-5666659.pdf",
+   "themes": [
+    "account_suspension",
+    "settlement_hold"
+   ],
+   "user_type": "unknown",
+   "summary": "Seller's account blocked after a handbag sale, money held for 180 days. Date is the acceptance deadline; decision issued about a month earlier.",
+   "outcome": "Not upheld.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg037",
+   "company": "PayPal",
+   "source": "fos",
+   "community": "UK Financial Ombudsman Service",
+   "date": "2022-07-15",
+   "url": "https://www.financial-ombudsman.org.uk/decision/DRN-3479960.pdf",
+   "themes": [
+    "account_suspension",
+    "support_unresponsive",
+    "refund_delay"
+   ],
+   "user_type": "unknown",
+   "summary": "Access restricted without a stated reason, delayed return of funds, poor service. Date is the acceptance deadline; decision issued about a month earlier.",
+   "outcome": "Upheld in part: GBP 50.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg038",
+   "company": "PayPal",
+   "source": "fos",
+   "community": "UK Financial Ombudsman Service",
+   "date": "2025-12-15",
+   "url": "https://www.financial-ombudsman.org.uk/decision/DRN-5800049.pdf",
+   "themes": [
+    "account_suspension",
+    "settlement_hold"
+   ],
+   "user_type": "unknown",
+   "summary": "Account permanently limited and money held up to 180 days. Date is the acceptance deadline; decision issued about a month earlier.",
+   "outcome": "Not upheld.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg039",
+   "company": "PayPal",
+   "source": "fos",
+   "community": "UK Financial Ombudsman Service",
+   "date": "2025-09-18",
+   "url": "https://www.financial-ombudsman.org.uk/decision/DRN-5706769.pdf",
+   "themes": [
+    "settlement_hold"
+   ],
+   "user_type": "unknown",
+   "summary": "New business account had funds held and a rolling reserve imposed. Date is the acceptance deadline; decision issued about a month earlier.",
+   "outcome": "Upheld: GBP 150 for unexplained delay releasing initial funds.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  },
+  {
+   "id": "rg040",
+   "company": "PayPal",
+   "source": "fos",
+   "community": "UK Financial Ombudsman Service",
+   "date": "2026-01-05",
+   "url": "https://www.financial-ombudsman.org.uk/decision/DRN-5871377.pdf",
+   "themes": [
+    "account_suspension",
+    "support_unresponsive"
+   ],
+   "user_type": "unknown",
+   "summary": "Withdrawal blocked after a restriction and poor service (acceptance deadline printed as January 2025, likely a typo for 2026). Date is the acceptance deadline; decision issued about a month earlier.",
+   "outcome": "Not upheld.",
+   "company_reply_visible": "unknown",
+   "read_scope": "full"
+  }
+ ],
+ "aggregates": [
+  {
+   "source": "rbi",
+   "metric": "Ombudsman scheme complaints received FY2024-25 vs FY2023-24",
+   "values": {
+    "FY2024-25": 1334244,
+    "FY2023-24": 1175075,
+    "growth_pct": 13.55,
+    "digital_filing_pct": 91.22,
+    "top_categories": [
+     "loans and advances",
+     "credit cards"
+    ]
+   },
+   "url": "https://website.rbi.org.in/web/rbi/-/publications/annual-report-of-ombudsman-scheme-2024-25",
+   "as_of": "FY2024-25"
+  },
+  {
+   "source": "npci",
+   "metric": "UPI monthly volume and value, Nov 2026 (press reports of NPCI release)",
+   "values": {
+    "volume_bn": 24.72,
+    "oct_volume_bn": 25.47,
+    "value_lakh_cr": 31.13,
+    "yoy_volume_pct": 21,
+    "yoy_value_pct": 18
+   },
+   "url": "https://www.businesstoday.in/latest/trends/photo/upi-in-november-about-9500-payments-every-second-and-a-record-824-million-a-day-570538-2026-12-01",
+   "as_of": "2026-11"
+  },
+  {
+   "source": "fos",
+   "metric": "PayPal decisions reviewed",
+   "values": {
+    "reviewed": 12,
+    "upheld_or_part": 4,
+    "not_upheld": 8,
+    "theme": "mostly account limits and 180-day holds"
+   },
+   "url": "https://www.financial-ombudsman.org.uk/decisions-case-studies/ombudsman-decisions",
+   "as_of": "2026-12-05"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "RBI fined Pine Labs Rs 3.10 lakh for PPI directions non-compliance",
+   "value": "order 2026-03-23",
+   "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62452",
+   "as_of": "2026-03-27",
+   "verified": true
+  },
+  {
+   "claim": "RBI asked Razorpay to pause onboarding new online merchants",
+   "value": "Dec 2022 to about Dec 2023",
+   "source_url": "https://yourstory.com/2022/12/razorpay-pine-labs-stripe-withhold-onboarding-new-merchants-audit-payment-aggregator",
+   "as_of": "2022-12-16",
+   "verified": false
+  },
+  {
+   "claim": "Razorpay received PA-CB cross-border authorisation",
+   "value": "announced 2025-12-02",
+   "source_url": "https://razorpay.com/blog/razorpay-rbi-pa-cb-licence-international-payments/",
+   "as_of": "2025-12-02",
+   "verified": false
+  },
+  {
+   "claim": "Delhi HC held PayPal Payments is a payment system operator under PMLA but quashed Rs 96 lakh FIU penalty",
+   "value": "2023-07-24",
+   "source_url": "https://indiankanoon.org/doc/181550705/",
+   "as_of": "2023-07-24",
+   "verified": true
+  },
+  {
+   "claim": "CFPB PayPal Credit order",
+   "value": "$15m redress + $10m penalty",
+   "source_url": "https://www.consumerfinance.gov/enforcement/actions/bill-me-later-paypal",
+   "as_of": "2015-05",
+   "verified": false
+  },
+  {
+   "claim": "FTC Venmo final order",
+   "value": "docket C-4651, 10-year assessments",
+   "source_url": "https://www.ftc.gov/system/files/documents/cases/1623102-c4651_paypal_venmo_decision_and_order_final_5-24-18.pdf",
+   "as_of": "2018-05-24",
+   "verified": false
+  },
+  {
+   "claim": "NYDFS penalty on PayPal",
+   "value": "$2 million",
+   "source_url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20250123",
+   "as_of": "2025-01-23",
+   "verified": false
+  },
+  {
+   "claim": "UOKiK fine on PayPal Europe",
+   "value": "PLN 106.6m (~$27.3m), not final",
+   "source_url": "https://uokik.gov.pl/en/Download/744",
+   "as_of": "2024-07",
+   "verified": false
+  },
+  {
+   "claim": "Hawaii OCP settlement with PayPal",
+   "value": "$6 million",
+   "source_url": "https://governor.hawaii.gov/?p=10218",
+   "as_of": "2025-12",
+   "verified": false
+  }
+ ],
+ "blocked": [
+  "ftc.gov direct press-release URLs returned 404 (case PDF URL from search not re-fetched)",
+  "consumerfinance.gov returned 403 to curl",
+  "RBI Ombudsman annual report tables and NPCI primary pages not retrieved",
+  "RBI payment aggregator authorisation list PDF not opened (only reported via press)",
+  "No NCDRC or district commission order naming Pine Labs or PayPal found on Indian Kanoon"
+ ],
+ "limits": "Indian Kanoon surfaced only one consumer-commission order naming Razorpay and none for Pine Labs or PayPal, so Indian company items are mostly High Court regulatory, tax and commercial matters. FOS dates are acceptance deadlines. Some dates are approximate. Search-sourced PayPal regulator items were not opened."
+}

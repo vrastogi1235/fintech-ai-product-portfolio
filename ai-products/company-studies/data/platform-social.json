@@ -1,0 +1,332 @@
+{
+ "platform": "social networks",
+ "collected": "2026-12-05",
+ "method": "Mastodon public hashtag timeline API (mastodon.social, no login) fetched via obscura for razorpay, pinelabs, paypal, paypalscam, paypalsucks, paypalsupport, paypalfraud; agent-reach twitter/facebook/instagram attempted with public routes. Records filtered by hand for complaint or care relevance; only hashtag-tagged posts visible, text read at snippet length.",
+ "records": [
+  {
+   "id": "sc001",
+   "company": "Razorpay",
+   "source": "mastodon",
+   "community": "mas.to",
+   "date": "2026-01-27",
+   "url": "https://mas.to/@tokyo_0/115965371124045117",
+   "themes": [
+    "fees_pricing"
+   ],
+   "user_type": "merchant",
+   "summary": "A poster says Razorpay pushes Indian businesses accepting international payments to settle in USD, which they view as costly.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc002",
+   "company": "Razorpay",
+   "source": "mastodon",
+   "community": "mastodon.maobui.com (bot repost)",
+   "date": "2025-11-18",
+   "url": "https://mastodon.maobui.com/@reddit_tech_vn_bot/115570653140357834",
+   "themes": [
+    "fees_pricing"
+   ],
+   "user_type": "developer",
+   "summary": "A side-project builder compares PayPal fees of roughly 7-8 percent against Razorpay International at about 2.5 percent for international payments.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc003",
+   "company": "Razorpay",
+   "source": "mastodon",
+   "community": "mastodon.maobui.com (bot repost)",
+   "date": "2025-12-24",
+   "url": "https://mastodon.maobui.com/@reddit_tech_vn_bot/115775913966071775",
+   "themes": [
+    "integration_api",
+    "other"
+   ],
+   "user_type": "developer",
+   "summary": "A SaaS developer in India asks how to collect payments from international customers where Stripe is unavailable.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc004",
+   "company": "Razorpay",
+   "source": "mastodon",
+   "community": "mastodon.social",
+   "date": "2025-01-21",
+   "url": "https://mastodon.social/@tekginger/113865808688737052",
+   "themes": [
+    "other"
+   ],
+   "user_type": "merchant",
+   "summary": "A post discusses the impact on merchants of Razorpay and Cashfree moving away from Juspay (news-style, not a first-hand complaint).",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc005",
+   "company": "Razorpay",
+   "source": "mastodon",
+   "community": "mastodon.social",
+   "date": "2022-07-05",
+   "url": "https://mastodon.social/@rmathew/108595991614060671",
+   "themes": [
+    "other",
+    "fraud_scam"
+   ],
+   "user_type": "unknown",
+   "summary": "A poster criticises Razorpay over the 2022 episode in which customer data was shared with authorities, reacting to a news fact-check post.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc006",
+   "company": "Razorpay",
+   "source": "mastodon",
+   "community": "freeradical.zone",
+   "date": "2022-07-05",
+   "url": "https://freeradical.zone/@logic/108594817212071272",
+   "themes": [
+    "other"
+   ],
+   "user_type": "payer",
+   "summary": "A poster asks Razorpay to notify and apologise to people whose data was shared in 2022.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc007",
+   "company": "Razorpay",
+   "source": "mastodon",
+   "community": "mastodon.social",
+   "date": "2022-07-06",
+   "url": "https://mastodon.social/@priyabrata/108598613080644093",
+   "themes": [
+    "other"
+   ],
+   "user_type": "unknown",
+   "summary": "A poster disputes Razorpay's public response about regulatory oversight during the 2022 data-sharing controversy.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc008",
+   "company": "PayPal",
+   "source": "mastodon",
+   "community": "mastodon.llamachile.tube",
+   "date": "2026-12-03",
+   "url": "https://mastodon.llamachile.tube/@mshallop/117724006654296139",
+   "themes": [
+    "support_unresponsive",
+    "fraud_scam"
+   ],
+   "user_type": "payer",
+   "summary": "A long-time customer says they could not reach a live representative to report a fraudulent transaction.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc009",
+   "company": "PayPal",
+   "source": "bluesky",
+   "community": "bridged via fed.brid.gy",
+   "date": "2026-12-03",
+   "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:ejp2az4muaubl4hoea23rein/post/3n3qvnqtbac2m",
+   "themes": [
+    "account_suspension",
+    "support_unresponsive"
+   ],
+   "user_type": "unknown",
+   "summary": "A Polish-language post says the account was blocked with no reason given and a data-deletion request was not honoured as hoped.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc010",
+   "company": "PayPal",
+   "source": "mastodon",
+   "community": "kind.social",
+   "date": "2026-12-01",
+   "url": "https://kind.social/@lilian/117711313804281401",
+   "themes": [
+    "payment_failure",
+    "other"
+   ],
+   "user_type": "payer",
+   "summary": "A user says that after dismissing a two-factor prompt by mistake, PayPal never prompted again so they could not retry.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc011",
+   "company": "PayPal",
+   "source": "mastodon",
+   "community": "nrw.social",
+   "date": "2026-12-01",
+   "url": "https://nrw.social/@laaspher/117710940543863992",
+   "themes": [
+    "dispute_chargeback"
+   ],
+   "user_type": "buyer",
+   "summary": "A post notes that the European Wero payment system lacks buyer protection comparable to PayPal's, which some users cite as a reason to stay.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc012",
+   "company": "PayPal",
+   "source": "mastodon",
+   "community": "social.tchncs.de",
+   "date": "2026-12-04",
+   "url": "https://social.tchncs.de/@PC_Fluesterer/117729428355428855",
+   "themes": [
+    "fraud_scam"
+   ],
+   "user_type": "payer",
+   "summary": "A German security post analyses the 'PayPal overpaid' scam targeting classified-ad sellers before the holidays.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc013",
+   "company": "PayPal",
+   "source": "mastodon",
+   "community": "verbraucherzentrale.social",
+   "date": "2026-12-03",
+   "url": "https://verbraucherzentrale.social/@phishing_radar/117721681797288438",
+   "themes": [
+    "fraud_scam",
+    "account_suspension"
+   ],
+   "user_type": "payer",
+   "summary": "A consumer-advice feed warns of a phishing message falsely claiming the PayPal account is restricted.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc014",
+   "company": "PayPal",
+   "source": "mastodon",
+   "community": "spam.tamagothi.de",
+   "date": "2026-12-03",
+   "url": "https://spam.tamagothi.de/2026/12/03/ihr-konto-wurde-eingeschraenkt-067261980809/",
+   "themes": [
+    "fraud_scam",
+    "account_suspension"
+   ],
+   "user_type": "payer",
+   "summary": "A blog logs a spam email with a fake 'account restricted' notice.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc015",
+   "company": "PayPal",
+   "source": "mastodon",
+   "community": "infosec.exchange",
+   "date": "2025-11-28",
+   "url": "https://infosec.exchange/@Hacktivate/115627528874480630",
+   "themes": [
+    "fraud_scam"
+   ],
+   "user_type": "payer",
+   "summary": "A security poster warns of a wave of realistic PayPal-themed phishing aimed at stealing logins.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc016",
+   "company": "PayPal",
+   "source": "mastodon",
+   "community": "infosec.exchange",
+   "date": "2025-11-28",
+   "url": "https://infosec.exchange/@Hacktivate/115627888707503197",
+   "themes": [
+    "fraud_scam"
+   ],
+   "user_type": "payer",
+   "summary": "A poster asks whether others have received emails, texts or calls attempting to scam their PayPal account.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc017",
+   "company": "PayPal",
+   "source": "mastodon",
+   "community": "social.tchncs.de",
+   "date": "2025-02-28",
+   "url": "https://social.tchncs.de/@tarnkappeinfo/114082423474380515",
+   "themes": [
+    "fraud_scam",
+    "integration_api"
+   ],
+   "user_type": "unknown",
+   "summary": "A news post reports PayPal's no-code checkout feature being abused for phishing.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc018",
+   "company": "PayPal",
+   "source": "mastodon",
+   "community": "mastodon.social",
+   "date": "2024-12-16",
+   "url": "https://mastodon.social/@Godzil/113664305420854687",
+   "themes": [
+    "fraud_scam"
+   ],
+   "user_type": "payer",
+   "summary": "A PSA warns about a fake PayPal invoice request scam.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  },
+  {
+   "id": "sc019",
+   "company": "PayPal",
+   "source": "mastodon",
+   "community": "norden.social",
+   "date": "2026-12-04",
+   "url": "https://norden.social/@kersti/117730041422920650",
+   "themes": [
+    "other"
+   ],
+   "user_type": "payer",
+   "summary": "A user says they are trying life without PayPal, moving to Wero or bank transfer.",
+   "company_reply_visible": "unknown",
+   "read_scope": "snippet"
+  }
+ ],
+ "aggregates": [],
+ "facts": [
+  {
+   "claim": "Mastodon public tag timelines work without login but cover only posts tagged and federated to that instance.",
+   "value": "",
+   "source_url": "",
+   "as_of": "",
+   "verified": false
+  },
+  {
+   "claim": "No Pine Labs complaint or customer-care posts found; only news and IPO posts.",
+   "value": "",
+   "source_url": "",
+   "as_of": "",
+   "verified": false
+  },
+  {
+   "claim": "Razorpay hits were mostly news, jobs or product posts; few complaints.",
+   "value": "",
+   "source_url": "",
+   "as_of": "",
+   "verified": false
+  }
+ ],
+ "blocked": [
+  "twitter: agent-reach public-web search returned no usable content (UPSTREAM_BROKEN)",
+  "facebook: agent-reach rate-limited with no results; no login route attempted",
+  "instagram: agent-reach supports only opencli backend, not public-web; not used",
+  "bluesky: search API requires auth (AuthMissing) or returned 403 from public endpoint; one record only via Mastodon bridge",
+  "threads: not reachable without login; not attempted"
+ ],
+ "limits": "Small, non-random sample; hashtag-biased; many records are scam warnings not customer-care interactions; company replies not observable; Pine Labs has zero records; Razorpay has 7 (3 from 2022); PayPal 12."
+}
