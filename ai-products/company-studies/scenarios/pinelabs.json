@@ -1,0 +1,25 @@
+{
+  "name": "Pine Labs: EMI sales where the buyer cannot tell the total cost",
+  "unit": "EMI sales shown a cost screen",
+  "currency": "Rs",
+  "accounts_per_year": 1000000,
+  "monthly_value": 120,
+  "p_churn": 0.05,
+  "reduction": 0.40,
+  "lifetime_months": 1,
+  "tickets_per_case": 0.03,
+  "ticket_cost": 400,
+  "ticket_reduction": 0.50,
+  "build_cost": 15000000,
+  "basis": {
+    "accounts_per_year": {"status": "assumed", "note": "A sizing unit. Pine Labs knows how many EMI sales it processes. For context, a media write-up of its September 2026 quarter gives 229 crore transactions in the quarter"},
+    "monthly_value": {"status": "assumed", "note": "Revenue to Pine Labs per EMI sale. Not public. Average revenue per transaction across all payments is about Rs 3.5 (806.2 crore over 229 crore, from that write-up), so an EMI sale is assumed to earn far more"},
+    "p_churn": {"status": "assumed", "note": "Share of EMI sales lost, cancelled or disputed because the buyer could not tell the cost"},
+    "reduction": {"status": "assumed", "note": "Share of those a clear total-cost screen would prevent"},
+    "lifetime_months": {"status": "assumed", "note": "One, because a lost sale is a one-off, not a recurring account"},
+    "tickets_per_case": {"status": "assumed", "note": "Share of EMI sales that turn into a question, dispute or chargeback. Posts show buyers asking online, with merchant, bank and Pine Labs each handling parts"},
+    "ticket_cost": {"status": "assumed", "note": "Rupees of handling cost per question or dispute, spread across the parties"},
+    "ticket_reduction": {"status": "assumed", "note": "Share of those a clear screen and receipt would remove"},
+    "build_cost": {"status": "assumed", "note": "One-off cost of the screen, receipt line and bank integration"}
+  }
+}
