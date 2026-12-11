@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dispute copilot demo</title>
+<style>
+  :root { --bg:#fafafa; --fg:#1b1b1f; --muted:#5b5b66; --card:#fff; --line:#d9d9e0; --accent:#1f5eff; --warn:#7a4b00; --warnbg:#fff4de; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#131316; --fg:#ececf1; --muted:#a0a0ad; --card:#1c1c21; --line:#34343c; --accent:#7aa2ff; --warn:#ffd48a; --warnbg:#3a2d12; }
+  }
+  body { font: 16px/1.5 system-ui, sans-serif; background: var(--bg); color: var(--fg); margin: 0; padding: 16px; }
+  main { max-width: 520px; margin: 0 auto; }
+  .note { background: var(--warnbg); color: var(--warn); padding: 10px 12px; border-radius: 8px; font-size: 14px; }
+  form, #out { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-top: 16px; }
+  label { display: block; font-size: 14px; color: var(--muted); margin-top: 12px; }
+  label.check { display: flex; gap: 8px; align-items: center; color: var(--fg); margin-top: 6px; }
+  select, input[type=number] { width: 100%; box-sizing: border-box; padding: 8px; font-size: 16px; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 6px; }
+  button { margin-top: 16px; padding: 10px 16px; font-size: 16px; background: var(--accent); color: #fff; border: 0; border-radius: 6px; cursor: pointer; }
+  #out { display: none; }
+  .big { font-size: 22px; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Dispute evidence copilot</h1>
+  <p class="note">Synthetic data only. The checklists and win odds are a simulator's assumptions, not card network rules.</p>
+  <form id="f">
+    <label for="reason">Dispute reason</label>
+    <select id="reason"></select>
+    <label for="amount">Amount (USD)</label>
+    <input id="amount" type="number" min="1" step="any" value="60" required>
+    <fieldset style="border:0;padding:0;margin:12px 0 0"><legend style="font-size:14px;color:var(--muted)">Evidence you already have</legend><div id="items"></div></fieldset>
+    <button type="submit">Get recommendation</button>
+  </form>
+  <section id="out" aria-live="polite">
+    <div class="big" id="action"></div>
+    <p id="why"></p>
+    <ul id="missing"></ul>
+  </section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+let schema = {};
+function renderItems() {
+  $("items").innerHTML = "";
+  for (const item of schema[$("reason").value]) {
+    const l = document.createElement("label");
+    l.className = "check";
+    const c = document.createElement("input");
+    c.type = "checkbox"; c.value = item;
+    l.append(c, item.replaceAll("_", " "));
+    $("items").append(l);
+  }
+}
+function show(action, why, missing) {
+  $("action").textContent = action;
+  $("why").textContent = why;
+  $("missing").replaceChildren(...missing.map((m) => {
+    const li = document.createElement("li");
+    li.textContent = `${m.item.replaceAll("_", " ")}: win chance ${(m.p_win_if_added * 100).toFixed(0)}% if added`;
+    return li;
+  }));
+  $("out").style.display = "block";
+}
+fetch("/schema").then((r) => r.json()).then((s) => {
+  schema = s;
+  for (const r of Object.keys(s)) $("reason").append(new Option(r.replaceAll("_", " "), r));
+  renderItems();
+}).catch(() => show("Error", "Could not reach the API. Is uvicorn running?", []));
+$("reason").addEventListener("change", renderItems);
+$("f").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const evidence = [...document.querySelectorAll("#items input:checked")].map((c) => c.value);
+  try {
+    const res = await fetch("/advise", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ reason: $("reason").value, amount_usd: Number($("amount").value), evidence }) });
+    const data = await res.json();
+    if (!res.ok) return show("Error", typeof data.detail === "string" ? data.detail : "Check the inputs.", []);
+    show(data.action.replaceAll("_", " "), data.reason, data.missing);
+  } catch {
+    show("Error", "Could not reach the API. Is uvicorn running?", []);
+  }
+});
+</script>
+</body>
+</html>
