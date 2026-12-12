@@ -1,0 +1,53 @@
+{
+    "name":  "PayPal: accounts that are limited or have funds held",
+    "unit":  "limited or held accounts",
+    "currency":  "USD",
+    "accounts_per_year":  100000,
+    "monthly_value":  3,
+    "p_churn":  0.35,
+    "reduction":  0.2,
+    "lifetime_months":  36,
+    "tickets_per_case":  4,
+    "ticket_cost":  8,
+    "ticket_reduction":  0.3,
+    "build_cost":  5000000,
+    "basis":  {
+                  "accounts_per_year":  {
+                                            "status":  "assumed",
+                                            "note":  "A sizing unit. PayPal knows how many accounts it limits or holds funds on each year"
+                                        },
+                  "monthly_value":  {
+                                        "status":  "derived",
+                                        "source":  "https://www.sec.gov/Archives/edgar/data/0001633917/000163391726000086/pypl3q-26earningsrelease.htm",
+                                        "note":  "Transaction margin dollars of USD 3,950M for the quarter divided by 440M active accounts and 3 months, about USD 3.0 per account per month. An average across all accounts. Sellers and freelancers who get limited are likely worth more"
+                                    },
+                  "p_churn":  {
+                                  "status":  "assumed",
+                                  "note":  "Chance a limited or held account stops using PayPal"
+                              },
+                  "reduction":  {
+                                    "status":  "assumed",
+                                    "note":  "Share of that churn clearer reasons and a visible timeline would prevent"
+                                },
+                  "lifetime_months":  {
+                                          "status":  "assumed",
+                                          "note":  "Months of margin a retained account would still give"
+                                      },
+                  "tickets_per_case":  {
+                                           "status":  "assumed",
+                                           "note":  "Contacts a limited account generates. Reviews describe chatbot-only support and repeated attempts"
+                                       },
+                  "ticket_cost":  {
+                                      "status":  "assumed",
+                                      "note":  "US dollars of handling cost per contact"
+                                  },
+                  "ticket_reduction":  {
+                                           "status":  "assumed",
+                                           "note":  "Share of those contacts a status page would remove"
+                                       },
+                  "build_cost":  {
+                                     "status":  "assumed",
+                                     "note":  "One-off cost of a status layer for limitations and holds"
+                                 }
+              }
+}
