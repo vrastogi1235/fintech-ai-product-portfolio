@@ -36,9 +36,9 @@ Who is writing: 51 merchants (62%), 18 payers (22%), 12 developers (15%) and 1 u
 
 ## What the posts describe, in my words
 
-1. **A merchant is told to wait, and nobody says for how long.** Merchants describe settlements held for a compliance review, asked for invoices, delivery proof and sometimes a physical visit, then waiting weeks while tickets and escalations get template replies. The complaint is less about the review than about not knowing what is outstanding or when it ends.
-2. **A payer is stuck between three parties.** Payers describe a refund or a failed-but-debited payment where the merchant says it was sent, the gateway says it refunded, and the bank cannot find it. Several do not know whom to contact.
-3. **A new merchant or developer is blocked at the start.** Developers and new merchants describe an account approved but no payment working, or suspended days after integration work, with a ticket that stays open.
+1. A merchant is told to wait, and nobody says for how long. Merchants describe settlements held for a compliance review, asked for invoices, delivery proof and sometimes a physical visit, then waiting weeks while tickets and escalations get template replies. The complaint is less about the review than about not knowing what is outstanding or when it ends.
+2. A payer is stuck between three parties. Payers describe a refund or a failed-but-debited payment where the merchant says it was sent, the gateway says it refunded, and the bank cannot find it. Several do not know whom to contact.
+3. A new merchant or developer is blocked at the start. Developers and new merchants describe an account approved but no payment working, or suspended days after integration work, with a ticket that stays open.
 
 The common thread across all three is a process with no visible status, owner or end date.
 
