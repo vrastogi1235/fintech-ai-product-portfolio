@@ -19,10 +19,11 @@ The first 30 days are mapped in [CONTENT_CALENDAR.md](CONTENT_CALENDAR.md). The 
 | Dispute evidence copilot | Merchants losing chargebacks for missing evidence | Planned |
 | Merchant cash-flow underwriting signals | Lending decisions for small merchants with thin files | Planned |
 | Payments support agent with evaluation | Support answers that are fast but wrong | Planned |
+| [Company studies: Razorpay, Pine Labs, PayPal](ai-products/company-studies) | Where customers of three payments companies get stuck, and what fixing it might be worth | [Read](case-studies/three-companies-one-gap.md) |
 
 ## Ground rules
 
-- All data here is synthetic and labelled that way.
+- Most data here is synthetic and labelled that way. The company studies use public posts and official counts instead, with names and identifying detail removed.
 - No employer information, no real customer data, no API keys.
 - Company facts come from public sources and link to them. Estimates and assumptions are marked.
 - Anything that calls an LLM has an offline mode, so you can run it without an API key.

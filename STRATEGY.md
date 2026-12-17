@@ -27,7 +27,7 @@ The portfolio should read as the work of a product manager who can build, not an
 
 ## Data and safety rules
 
-- All data is synthetic and labelled synthetic in every README. Generators are in the repo.
+- Most data is synthetic and labelled synthetic in every README. The company studies are the exception: they use public posts and official counts, with names and identifying detail removed, and every write-up says how the sample was gathered and what it cannot show.
 - No employer information, no real customer data, no keys, no claims of users or revenue.
 - Facts about companies come from public sources and carry links. Estimates and assumptions are marked.
 - You have a Claude subscription but no API key. Any LLM feature ships with an offline mode (rules or pre-recorded sample outputs, clearly labelled) so the demo runs for anyone. A key is read from an environment variable and never committed.
