@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merchant underwriting demo</title>
+<style>
+  :root { --bg:#fafafa; --fg:#1b1b1f; --muted:#5b5b66; --card:#fff; --line:#d9d9e0; --accent:#1f5eff; --warn:#7a4b00; --warnbg:#fff4de; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#131316; --fg:#ececf1; --muted:#a0a0ad; --card:#1c1c21; --line:#34343c; --accent:#7aa2ff; --warn:#ffd48a; --warnbg:#3a2d12; }
+  }
+  body { font: 16px/1.5 system-ui, sans-serif; background: var(--bg); color: var(--fg); margin: 0; padding: 16px; }
+  main { max-width: 520px; margin: 0 auto; }
+  .note { background: var(--warnbg); color: var(--warn); padding: 10px 12px; border-radius: 8px; font-size: 14px; }
+  form, #out { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-top: 16px; }
+  label { display: block; font-size: 14px; color: var(--muted); margin-top: 12px; }
+  input { width: 100%; box-sizing: border-box; padding: 8px; font-size: 16px; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 6px; }
+  button { margin-top: 16px; padding: 10px 16px; font-size: 16px; background: var(--accent); color: #fff; border: 0; border-radius: 6px; cursor: pointer; }
+  #out { display: none; }
+  .big { font-size: 22px; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Merchant underwriting</h1>
+  <p class="note">Synthetic data only. This is a teaching model, not a credit decision. Region is never an input.</p>
+  <form id="f">
+    <label for="tenure_months">Months trading</label>
+    <input id="tenure_months" type="number" min="0" step="1" value="18" required>
+    <label for="avg_monthly_revenue">Average monthly revenue</label>
+    <input id="avg_monthly_revenue" type="number" min="1" step="any" value="8000" required>
+    <label for="volatility">Revenue volatility (0 to 1, spread of monthly revenue)</label>
+    <input id="volatility" type="number" min="0" max="1" step="any" value="0.3" required>
+    <label for="trend">12-month revenue trend (0.1 means +10%)</label>
+    <input id="trend" type="number" step="any" value="0.05" required>
+    <label for="refund_rate">Refund rate (0 to 1)</label>
+    <input id="refund_rate" type="number" min="0" max="1" step="any" value="0.03" required>
+    <label for="dispute_rate">Dispute rate (0 to 1)</label>
+    <input id="dispute_rate" type="number" min="0" max="1" step="any" value="0.005" required>
+    <button type="submit">Get decision</button>
+  </form>
+  <section id="out" aria-live="polite">
+    <div class="big" id="decision"></div>
+    <p id="detail"></p>
+    <ul id="reasons"></ul>
+  </section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const show = (d, detail, reasons) => {
+  $("decision").textContent = d;
+  $("detail").textContent = detail;
+  $("reasons").replaceChildren(...reasons.map((r) => Object.assign(document.createElement("li"), { textContent: r })));
+  $("out").style.display = "block";
+};
+$("f").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const body = {};
+  for (const k of ["tenure_months", "avg_monthly_revenue", "volatility", "trend", "refund_rate", "dispute_rate"]) body[k] = Number($(k).value);
+  try {
+    const res = await fetch("/decide", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    const data = await res.json();
+    if (!res.ok) return show("Error", Array.isArray(data.detail) ? "Check the inputs." : String(data.detail), []);
+    show(data.decision, `Estimated default risk ${(data.p_default * 100).toFixed(1)}% against an approval limit of ${(data.threshold * 100).toFixed(1)}%.`, data.reasons);
+  } catch {
+    show("Error", "Could not reach the API. Is uvicorn running?", []);
+  }
+});
+</script>
+</body>
+</html>
