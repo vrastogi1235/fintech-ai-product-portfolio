@@ -1,11 +1,11 @@
 # Skills used
 
-| Skill | Source | Location | Purpose | Used in | Limits |
-|---|---|---|---|---|---|
-| humanizer:humanizer | Claude plugin, installed | Plugin directory in Claude config | Removes AI writing patterns from text | All written deliverables | Needs a factual review after each pass |
-| product-manager-toolkit | Claude plugin, installed | Plugin directory in Claude config | PRDs, RICE, interview synthesis | PRDs and prioritisation | Frameworks only, no market data |
-| superpowers (TDD, debugging, verification) | Claude plugin, installed | Plugin directory in Claude config | Test-first builds, evidence before claims | Flagship builds | Adds process steps |
-| ponytail | github.com/DietrichGebert/ponytail | Not installed yet, user installs with /plugin | Keeps code minimal | All code | Benchmarks are the author's own, hooks not audited |
-| skill-finder | github.com/ckorhonen/claude-skills | Read only, not installed | Skill discovery | Discovery | Auto-installs by design, I do not use that step |
+Only tools I actually used are listed. A skill that was installed but not used does not appear here.
 
-Log is updated every time a skill is added, used or rejected.
+| Tool | Source | What it does | Used for | Limits |
+|---|---|---|---|---|
+| Humanizer | Claude plugin | Removes common AI writing patterns | A pass over the plan and every written day. Changes were mostly formatting: bold run-in labels removed, no dashes or stock phrases found | Needs a factual review after each pass |
+| Ponytail | github.com/DietrichGebert/ponytail, Claude plugin | Pushes toward the smallest working code and one small test | All code in `ai-products/` | The author's benchmark numbers are self-reported and I have not verified them |
+| Obscura | Local headless browser | Loads pages that block ordinary fetching | Reading a PayPal marketing page during research | Captured only that page, not PayPal's terms |
+| Agent Reach | Local command-line tool | Reads public web pages and searches Reddit through public routes | Collecting public posts for the company studies | I did not run its setup, login or add commands. Reddit, YouTube and Facebook rate-limited it, and X needs a login |
+| Skill Finder | github.com/ckorhonen/claude-skills | Searches a registry and installs skills | Read for ideas. I did not use its auto-install | Installs without asking by design |
