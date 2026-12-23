@@ -1,0 +1,43 @@
+"""Knowledge base for a fictional payments company called Paylet.
+
+Paylet does not exist. Every policy below is invented for this demo, so the project
+tests the evaluation method and not any real company's support answers.
+"""
+FAQS = [
+    ("refund_timeline", "How long do refunds take?",
+     "Refunds are sent within 5 to 7 business days after approval. Your bank may need extra time to show the money."),
+    ("refund_request", "How do I request a refund?",
+     "Open the order in your dashboard, choose Request refund and pick a reason. The merchant reviews it first."),
+    ("payment_failed", "Why did my payment fail?",
+     "Common reasons are insufficient funds, an expired card, or your bank declining the payment. Check your details and try again, or use another method."),
+    ("retry_payment", "Can I try the payment again?",
+     "Yes. After a technical error, wait about an hour. After insufficient funds, try again once the money has arrived."),
+    ("update_card", "How do I update my card details?",
+     "Go to Settings, then Payment methods, and choose Edit next to the card."),
+    ("fees", "What fees do you charge?",
+     "Paylet charges the merchant a processing fee shown in their agreement. Customers do not pay Paylet a fee."),
+    ("payout_schedule", "When do merchants get paid?",
+     "Payouts are sent every business day for payments that settled the day before."),
+    ("payout_delayed", "Why is my payout late?",
+     "Payouts can be delayed by bank holidays or verification checks. The Payouts page shows the current status."),
+    ("change_email", "How do I change my account email?",
+     "Go to Settings, then Profile, and confirm the new address with the code we send you."),
+    ("reset_password", "I forgot my password, what do I do?",
+     "Choose Forgot password on the sign-in page and follow the link in the email."),
+    ("receipts", "Where can I find my receipt?",
+     "Receipts are emailed after each payment and listed under Orders."),
+    ("currencies", "Which currencies do you support?",
+     "Paylet supports INR, USD and EUR."),
+    ("upi_pending", "My UPI payment is pending, should I pay again?",
+     "Do not pay again yet. Pending UPI payments usually settle or reverse within a day. Check Orders for the final status."),
+    ("card_hold", "Why is there a hold on my card?",
+     "Some banks show a temporary authorization hold that drops off within a few days."),
+    ("close_account", "How do I close my account?",
+     "Go to Settings, then Account, and choose Close account. Pending payouts must finish first."),
+    ("support_hours", "When is support available?",
+     "Support is available on business days from 9am to 6pm IST."),
+    ("payment_methods", "Which payment methods can I use?",
+     "Cards and UPI."),
+    ("invoices", "Can I get an invoice for my payment?",
+     "Merchants issue invoices. Ask the merchant through the order page."),
+]
