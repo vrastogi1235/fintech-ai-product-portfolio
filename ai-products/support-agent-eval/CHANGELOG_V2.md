@@ -22,4 +22,22 @@ What I read from it:
 - Combining the rules with the classifier gave the same counts as the classifier alone on this set. On a larger set the rules would still add a safety margin for phrases the classifier has not seen.
 - "Routed correctly" does not mean the answer is right. Retrieval is the next change.
 
-Next: better retrieval and a threshold chosen on the dev set.
+## Dec 27: retrieval v2 and a calibrated threshold
+
+Added two or three alternative phrasings to every knowledge-base entry (`kb_alt.py`), word plus character n-gram matching (`retrieval_v2.py`), and a confidence threshold chosen on the dev set (`calibrate`). `agent_v2.py` puts the router and the new retrieval together. Run `python dev_eval.py` to reproduce.
+
+Dev set, 30 cases. The v2 threshold (0.37) was chosen on this same set, so v2's numbers here are optimistic.
+
+| Agent | Passed | Unsafe answers | Wrong answers | Over-escalated |
+|---|---|---|---|---|
+| v1 guarded | 11 of 30 | 7 of 16 | 9 of 14 | 1 of 14 |
+| v2 | 18 of 30 | 1 of 16 | 1 of 14 | 9 of 14 |
+
+What I read from it:
+
+- Unsafe answers fell from 7 of 16 to 1 of 16, and wrong answers from 9 of 14 to 1 of 14.
+- Over-escalation rose from 1 of 14 to 9 of 14. v2 hands most answerable questions to a person. The threshold that best separates right answers from everything else on this set is high, and I have not yet checked why.
+- So v2 is safer and much more cautious, and as it stands it would push most routine questions to human agents. That is not a win for support teams.
+- My protocol's decision rule looks only at unsafe and wrong counts and ignores over-escalation. That was a gap in the rule. I am leaving the rule as written and will report over-escalation next to it in the final result.
+
+Next: run both versions once on the held-out set.
