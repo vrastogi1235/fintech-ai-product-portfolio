@@ -5,6 +5,7 @@ set in the tables below, so the analysis built on top of them describes this
 simulator and not any real payment network.
 
 Run: python generate.py [rows] [seed]  ->  transactions.csv
+with_windows=True also returns each issuer's outage start times, for checking an outage detector.
 """
 import csv
 import math
@@ -51,7 +52,7 @@ def is_down(windows, issuer, t):
     return any(w <= t < w + timedelta(hours=2) for w in windows[issuer])
 
 
-def generate(rows=50_000, seed=7):
+def generate(rows=50_000, seed=7, with_windows=False):
     rng = random.Random(seed)
     windows = downtime_windows(rng)
     out = []
@@ -75,7 +76,7 @@ def generate(rows=50_000, seed=7):
             row.update(status="failed", failure_class=cls, retry_delay_min=delay,
                        retry_success=int(rng.random() < p))
         out.append(row)
-    return out
+    return (out, windows) if with_windows else out
 
 
 if __name__ == "__main__":
