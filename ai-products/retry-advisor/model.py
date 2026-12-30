@@ -23,16 +23,18 @@ def _features(row, delay):
 
 
 class RetryModel:
+    features = staticmethod(_features)  # subclasses can add inputs, see model_outage.py
+
     def fit(self, failed_rows):
         self.vec = DictVectorizer()
-        X = self.vec.fit_transform([_features(r, r["retry_delay_min"]) for r in failed_rows])
+        X = self.vec.fit_transform([self.features(r, r["retry_delay_min"]) for r in failed_rows])
         # C=10: the default C=1 shrinks rare classes toward the average and let hard declines pass the stop test
         self.clf = LogisticRegression(C=10, max_iter=1000).fit(X, [r["retry_success"] for r in failed_rows])
         return self
 
     def scores(self, row):
         """Predicted recovery probability for each candidate delay."""
-        X = self.vec.transform([_features(row, d) for d in DELAYS])
+        X = self.vec.transform([self.features(row, d) for d in DELAYS])
         return dict(zip(DELAYS, self.clf.predict_proba(X)[:, 1]))
 
     def decide(self, row):
