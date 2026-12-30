@@ -14,6 +14,8 @@ Needs Python 3.12, numpy, scikit-learn, fastapi and uvicorn.
 python generate.py 50000 7     # writes transactions.csv (rows, seed)
 python analysis.py             # recovery by failure class and delay
 python backtest.py             # policies vs fixed 60 minutes
+python evaluate_outage.py     # outage detector vs the simulator's known outages
+python backtest_outage.py      # does the outage flag help the advisor?
 python -m unittest -q          # all tests
 uvicorn api:app                # demo at http://127.0.0.1:8000
 ```
@@ -28,6 +30,8 @@ uvicorn api:app                # demo at http://127.0.0.1:8000
 | `model.py` | Model v1, scores each delay and decides when to stop |
 | `api.py`, `demo.html` | HTTP API and a small demo page |
 | `backtest.py` | Time-split backtest with intervals |
+| `outage.py`, `evaluate_outage.py` | Outage detector with no look-ahead, and its precision and recall |
+| `model_outage.py`, `backtest_outage.py` | Model that receives the outage flag, and its backtest. Result: no measurable gain, see the [outage update](../../case-studies/retry-advisor-outage-update.md) |
 
 ## Data dictionary
 
@@ -50,5 +54,5 @@ The data is not committed. The seed makes it reproducible.
 
 - The recovery odds in `RETRY_P` are my assumptions, not measurements.
 - The model learns the simulator, so any gain shows the method works, not that the lift exists in production.
-- No fees, no double-debit modelling for pending payments, no issuer outage detection.
+- No fees and no double-debit modelling for pending payments. The outage flag was tested and added nothing measurable.
 - The demo page is minimal.
