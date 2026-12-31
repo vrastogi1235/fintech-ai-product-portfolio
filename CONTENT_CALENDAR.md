@@ -18,15 +18,21 @@ Work was written ahead and released one day at a time, so commit dates are relea
 
 Change from plan: the support agent uses retrieval only and no language model, so it needs no API key.
 
-## Month 2 (draft, to be revised after research)
+## Extension (25 to 31 December): shipped
 
-Each item still needs a research check before it is committed to.
+| Dates | What shipped |
+|---|---|
+| Dec 25 to Dec 28 | Support agent v2: protocol and fresh evaluation sets, routing classifier, retrieval and threshold, one held-out run and write-up |
+| Dec 29 to Dec 30 | Retry advisor outage detector and an outage-aware model, with a negative result |
+| Dec 31 | Year-end recap and the January plan |
 
-| Week | Idea | Why |
-|---|---|---|
-| 1 | Support agent v2: fresh held-out set, classifier for sensitive topics, better retrieval | Fixes the weakest result from month 1 |
-| 2 | A fraud or anomaly project on a public dataset, after checking its licence | First use of real data, and a pillar not yet covered |
-| 3 | UPI deep dive from NPCI primary documents: failure categories and retry safety | Closes the unverified NPCI claims and adds an India focus |
-| 4 | Financial document processing: extracting fields from invoices with an evaluation set | Another pillar, with clear measurable accuracy |
+## January (draft, research first)
 
-The first-week item is the only one with a firm start. The rest move if research shows a better problem.
+| Week | Idea |
+|---|---|
+| 1 | Read the NPCI circulars on UPI technical and business declines and write what they say |
+| 2 | Survey public payment and fraud datasets with reusable licences |
+| 3 | Support agent v3 with more sensitive-topic examples and a new held-out set |
+| 4 | A project on whichever real dataset week 2 supports, or a second teardown |
+
+The plan changes if the research says it should. See the [year-end recap](case-studies/2026-recap.md).

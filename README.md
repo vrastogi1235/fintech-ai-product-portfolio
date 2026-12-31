@@ -2,7 +2,7 @@
 
 I'm building a public body of work on payments and lending problems, aimed at AI product management roles in fintech. Each project starts with a problem and a metric, then ends in something that runs.
 
-The approach is in [STRATEGY.md](STRATEGY.md). The calendar and next steps are in [CONTENT_CALENDAR.md](CONTENT_CALENDAR.md). A summary of the first month is in the [month 1 recap](case-studies/month-1-recap.md).
+The approach is in [STRATEGY.md](STRATEGY.md). The calendar and next steps are in [CONTENT_CALENDAR.md](CONTENT_CALENDAR.md). Summaries: the [month 1 recap](case-studies/month-1-recap.md) and the [year-end recap](case-studies/2026-recap.md).
 
 ## How this repo works
 
@@ -19,6 +19,8 @@ The approach is in [STRATEGY.md](STRATEGY.md). The calendar and next steps are i
 | [Merchant underwriting signals](ai-products/merchant-underwriting) | Lending decisions for small merchants, with reasons and a fairness check | [Read](case-studies/merchant-underwriting-signals.md) |
 | [Support agent evaluation](ai-products/support-agent-eval) | Support bots that answer what they should escalate | [Read](case-studies/support-agent-evaluation.md) |
 | [Company studies: Razorpay, Pine Labs, PayPal](ai-products/company-studies) | Where customers of three payments companies get stuck, and what fixing it might be worth | [Read](case-studies/three-companies-one-gap.md) |
+
+Follow-ups: [support agent v2](case-studies/support-agent-v2.md) and the [retry advisor outage update](case-studies/retry-advisor-outage-update.md), a negative result.
 
 ## Ground rules
 

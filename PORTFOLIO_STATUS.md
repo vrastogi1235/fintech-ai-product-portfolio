@@ -1,6 +1,6 @@
 # Portfolio status
 
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 
 ## Completed
 - Four projects, all on synthetic data: [payment retry advisor](case-studies/payment-retry-advisor.md), [dispute evidence copilot](case-studies/dispute-evidence-copilot.md), [merchant underwriting signals](case-studies/merchant-underwriting-signals.md), [support agent evaluation](case-studies/support-agent-evaluation.md).
@@ -9,10 +9,10 @@ Last updated: 2026-12-30
 - Company studies on Razorpay, Pine Labs and PayPal: [the shared gap](case-studies/three-companies-one-gap.md), with evidence notes, value models and PRDs for each.
 - Product teardowns: Stripe Smart Retries, Stripe dispute flow, Stripe Capital.
 - Research: payment failure taxonomy, failure analysis, dispute lifecycle, merchant lending and rules, safe support agents, outage detection.
-- [Month 1 recap](case-studies/month-1-recap.md).
+- [Month 1 recap](case-studies/month-1-recap.md) and [year-end recap](case-studies/2026-recap.md).
 
 ## Active
-Year-end recap and the January plan.
+January plan: research first (NPCI circulars, public datasets), then support agent v3.
 
 ## Known gaps
 - No real data. Everything quantitative comes from simulators.
@@ -24,4 +24,4 @@ Year-end recap and the January plan.
 See SKILLS_USED.md.
 
 ## Next action
-Write the year-end recap and plan January around real data and the unverified NPCI claims.
+Read the NPCI circulars on UPI declines and write what they say, with links.
